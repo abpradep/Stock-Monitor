@@ -751,7 +751,38 @@
   "d18a4dea0d0e483c": "2026-11-28",
   "8471705c990095a1": "2026-11-28",
   "8083f3d0b221a735": "2026-11-28",
-  "dcd0f7e406470d45": "2026-11-28"
+  "dcd0f7e406470d45": "2026-11-28",
+  "7307d19c9d5468ed": "2026-11-28",
+  "b938105d22916d7a": "2026-11-28",
+  "913153a2edc6b128": "2026-11-28",
+  "12e028189958af6d": "2026-11-28",
+  "38fa92bb25b94772": "2026-11-28",
+  "b78d34950fdf0ce8": "2026-11-28",
+  "b32ce02eea2075dd": "2026-11-28",
+  "2f0ef1cbe7ee35f7": "2026-11-28",
+  "3a315e4a5e90fe4a": "2026-11-28",
+  "59f86da0ab519c2b": "2026-11-28",
+  "34eea13e5ec12140": "2026-11-28",
+  "a352e3b90093dca7": "2026-11-28",
+  "017fd47f59f90e04": "2026-11-28",
+  "6a3f44d234ec114e": "2026-11-28",
+  "cc0ef83b80a8fc74": "2026-11-28",
+  "42126b7597dda690": "2026-11-28",
+  "7e742688986c11a6": "2026-11-28",
+  "0cf7ddf2c50950f8": "2026-11-28",
+  "81e66773ead347e6": "2026-11-28",
+  "da4318f050b760f2": "2026-11-28",
+  "dd225c63ccb937ad": "2026-11-28",
+  "3451073eead6610c": "2026-11-28",
+  "1e6ab2902b7548a2": "2026-11-28",
+  "b193ba6b1a51201c": "2026-11-28",
+  "efb16a21d967399d": "2026-11-28",
+  "4afe6f18d9b19773": "2026-11-28",
+  "14fe8ce3d4104a1f": "2026-11-28",
+  "5a7b9133d2d218da": "2026-11-28",
+  "9601bd68faaaa1cd": "2026-11-28",
+  "4520ffc592b196a2": "2026-11-28",
+  "5f1fbbfafcfd5c75": "2026-11-28"
  },
  "price_alerted": {
   "2026-11-23": [],
@@ -1218,6 +1249,34 @@
     "impact": "Bearish",
     "importance": 5,
     "time": "14:49"
+   },
+   {
+    "symbol": "LAURUSLABS",
+    "event": "Earnings / results: Laurus Labs profit rises 124% to \u20b9362 crore in Q1FY27 on CDMO surge",
+    "impact": "Bullish",
+    "importance": 7,
+    "time": "23:53"
+   },
+   {
+    "symbol": "PPLPHARMA",
+    "event": "Earnings / results: Piramal Pharma Q2FY27 Results: Profit turns positive, margins to rise in H2",
+    "impact": "Bullish",
+    "importance": 7,
+    "time": "23:53"
+   },
+   {
+    "symbol": "ENTERO",
+    "event": "Earnings / results: Entero Healthcare expanding into MedTech, diagnostics; eyes \u20b91,000cr revenue",
+    "impact": "Neutral",
+    "importance": 7,
+    "time": "23:53"
+   },
+   {
+    "symbol": "NATCOPHARM",
+    "event": "Regulatory / legal: NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility",
+    "impact": "Neutral",
+    "importance": 8,
+    "time": "23:53"
    }
   ]
  },
@@ -1344,11 +1403,15 @@
   "a907552ceae02c17": "2026-11-28",
   "1f2028bb4dd4520b": "2026-11-28",
   "97bb5eab11a87fbb": "2026-11-28",
-  "7054b22f4e96c5bf": "2026-11-28"
+  "7054b22f4e96c5bf": "2026-11-28",
+  "7307d19c9d5468ed": "2026-11-28",
+  "cc0ef83b80a8fc74": "2026-11-28",
+  "81e66773ead347e6": "2026-11-28",
+  "dd225c63ccb937ad": "2026-11-28"
  },
- "last_report": "2026-11-28T14:49",
+ "last_report": "2026-11-28T23:53",
  "filing_sources": {
-  "checked": "2026-11-28 14:49",
+  "checked": "2026-11-28 23:53",
   "NSE": "ok: 10 filings for 8 stocks",
   "BSE": "failed: BSE refused the request (HTTP 403)"
  },
