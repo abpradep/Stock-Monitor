@@ -766,7 +766,84 @@
   "c9f2c5449727d434": "2026-12-04",
   "2e71ef124dd546a6": "2026-12-04",
   "5237f129acf934f4": "2026-12-04",
-  "afcd52f07b7c11cb": "2026-12-04"
+  "afcd52f07b7c11cb": "2026-12-04",
+  "880a9a7a829ab00c": "2026-12-04",
+  "a49f74289153e9e2": "2026-12-04",
+  "29f6c4e3d3bad347": "2026-12-04",
+  "b403fef876075358": "2026-12-04",
+  "6e21ab76596b4aad": "2026-12-04",
+  "fc1bf0e162cc4589": "2026-12-04",
+  "e87b0266f1101b16": "2026-12-04",
+  "363f7af0d15bd414": "2026-12-04",
+  "e1d6e930e40a9eec": "2026-12-04",
+  "92e09ef5ca72d016": "2026-12-04",
+  "ff9dcf025ef6601f": "2026-12-04",
+  "da973ef42b8e3c34": "2026-12-04",
+  "fb8bf8ccc7fc6217": "2026-12-04",
+  "b0f20a8c6deacb9f": "2026-12-04",
+  "3d624b1cc299e105": "2026-12-04",
+  "439711b108edd8bb": "2026-12-04",
+  "e69238c02e3eb089": "2026-12-04",
+  "47072a108cbde617": "2026-12-04",
+  "2e2e8c752ca991d2": "2026-12-04",
+  "81adb11dc6d885e5": "2026-12-04",
+  "577aa5b47a240e9e": "2026-12-04",
+  "90392cfccea4a4a0": "2026-12-04",
+  "ccd1464171524435": "2026-12-04",
+  "f09d8ebd58d5d13e": "2026-12-04",
+  "2c989fb99c6d5958": "2026-12-04",
+  "bcaa38c5cebd76be": "2026-12-04",
+  "7b42cdc3350f8de9": "2026-12-04",
+  "b1ec0884aba6f9ea": "2026-12-04",
+  "28f4fd180b923ce1": "2026-12-04",
+  "2de6b13b94836905": "2026-12-04",
+  "3b6634f75fc132d2": "2026-12-04",
+  "0bcffb6e33231d61": "2026-12-04",
+  "8355ea9e864aa2c8": "2026-12-04",
+  "ba582ff66c246817": "2026-12-04",
+  "8d1b69a9b72712de": "2026-12-04",
+  "c8a05d3f0ff3dea2": "2026-12-04",
+  "46ad97d6775db4a8": "2026-12-04",
+  "b1dff9bbec9a03bc": "2026-12-04",
+  "42798212b5ac5bd5": "2026-12-04",
+  "d032bd53ae372e65": "2026-12-04",
+  "607321d4e5b36271": "2026-12-04",
+  "fd29e72e456bb3c2": "2026-12-04",
+  "ab35f656b26f8834": "2026-12-04",
+  "d27192d71af442f8": "2026-12-04",
+  "b6eecfa33d7d71df": "2026-12-04",
+  "782170d73b3f3f2c": "2026-12-04",
+  "1bb73af85feceb76": "2026-12-04",
+  "05d354cb7fd1b899": "2026-12-04",
+  "adc911fb678fbedb": "2026-12-04",
+  "487b9b9609714e0c": "2026-12-04",
+  "da7ea2b18782d163": "2026-12-04",
+  "8fbac92d8ab51d5b": "2026-12-04",
+  "1c219ab84188f0b4": "2026-12-04",
+  "d62759b939cdd404": "2026-12-04",
+  "9340a420f0fd576f": "2026-12-04",
+  "f24a0beb08bb7b2c": "2026-12-04",
+  "271b548ad1f0e5aa": "2026-12-04",
+  "493e3edcd44de96d": "2026-12-04",
+  "4860841e470d1f18": "2026-12-04",
+  "f2351390d5717378": "2026-12-04",
+  "6fd6374c5e93ba89": "2026-12-04",
+  "562ede561eddc3d7": "2026-12-04",
+  "b3a77c99c04d7c00": "2026-12-04",
+  "5322bc9f887cc014": "2026-12-04",
+  "d1aea175447737a8": "2026-12-04",
+  "0ffa81ebc4289848": "2026-12-04",
+  "287293006099f9be": "2026-12-04",
+  "f36072c1eb05dc0b": "2026-12-04",
+  "3a46c05525e5bd5f": "2026-12-04",
+  "f8cdb8dc091d4ad7": "2026-12-04",
+  "d2de5cf8b26d9208": "2026-12-04",
+  "bdf65eb1be3e23a9": "2026-12-04",
+  "f0165dd889532be3": "2026-12-04",
+  "53ff769077673ee4": "2026-12-04",
+  "5d07799462616312": "2026-12-04",
+  "ef6a3063f906235a": "2026-12-04",
+  "99a4a076a14d5091": "2026-12-04"
  },
  "price_alerted": {
   "2026-11-27": [
@@ -788,7 +865,10 @@
    "EUREKAFORB:price"
   ],
   "2026-12-03": [],
-  "2026-12-04": []
+  "2026-12-04": [
+   "HINDWAREAP:volume",
+   "KARBON:price"
+  ]
  },
  "events": {
   "2026-11-27": [
@@ -1207,6 +1287,55 @@
     "impact": "Bullish",
     "importance": 6,
     "time": "07:57"
+   },
+   {
+    "symbol": "FDC",
+    "event": "Corporate action: [NSE filing] Post Buyback Public Announcement: FDC Limited has informed the Exchange about post Buyback Public Announcement (+1 more stories)",
+    "impact": "Bullish",
+    "importance": 5,
+    "time": "19:26"
+   },
+   {
+    "symbol": "PPLPHARMA",
+    "event": "Regulatory / legal: [NSE filing] General Updates: Disclosure under Regulation 30 of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015 - Successful closure of US FDA Inspection at PiramalPharma s manufacturing facility located at Morpeth (UK) facility",
+    "impact": "Neutral",
+    "importance": 8,
+    "time": "19:26"
+   },
+   {
+    "symbol": "CYIENT",
+    "event": "Sharp price move: Cyient jumps as its arm secures $145 million managed services agreement in Europe (+2 more stories)",
+    "impact": "Bullish",
+    "importance": 7,
+    "time": "19:26"
+   },
+   {
+    "symbol": "NATCOPHARM",
+    "event": "M&A / stake change: Natco Pharma promoter group acquires 1,230 shares via open market",
+    "impact": "Neutral",
+    "importance": 7,
+    "time": "19:26"
+   },
+   {
+    "symbol": "HINDWAREAP",
+    "event": "Management change: Nitesh R Takes Charge As CEO Of Hindware Home Innovation (+1 more stories)",
+    "impact": "Neutral",
+    "importance": 7,
+    "time": "19:26"
+   },
+   {
+    "symbol": "HINDWAREAP",
+    "event": "Unusual volume: 26.5x 20-day avg (price +3.3%)",
+    "impact": "Neutral",
+    "importance": 5,
+    "time": "19:26"
+   },
+   {
+    "symbol": "KARBON",
+    "event": "Price -5.0% today at \u20b988.35 (volume 4.9x 20-day avg)",
+    "impact": "Bearish (price action)",
+    "importance": 6,
+    "time": "19:26"
    }
   ]
  },
@@ -1309,12 +1438,24 @@
   "77539d01252c32e9": "2026-12-04",
   "af305bfa8df7a4b4": "2026-12-04",
   "23a7b120f81a8ce1": "2026-12-04",
-  "c9f2c5449727d434": "2026-12-04"
+  "c9f2c5449727d434": "2026-12-04",
+  "fc1bf0e162cc4589": "2026-12-04",
+  "2c989fb99c6d5958": "2026-12-04",
+  "b1ec0884aba6f9ea": "2026-12-04",
+  "3b6634f75fc132d2": "2026-12-04",
+  "8355ea9e864aa2c8": "2026-12-04",
+  "05d354cb7fd1b899": "2026-12-04",
+  "adc911fb678fbedb": "2026-12-04",
+  "da7ea2b18782d163": "2026-12-04",
+  "d4c258a925e97a22": "2026-12-04",
+  "562ede561eddc3d7": "2026-12-04",
+  "d1aea175447737a8": "2026-12-04",
+  "0ffa81ebc4289848": "2026-12-04"
  },
- "last_report": "2026-12-04T07:57",
+ "last_report": "2026-12-04T19:26",
  "filing_sources": {
-  "checked": "2026-12-04 07:57",
-  "NSE": "failed: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/corporate-announcements?index=equities&from_date=03-12-2026&to_date=04-12-2026",
+  "checked": "2026-12-04 19:26",
+  "NSE": "ok: 13 filings for 10 stocks",
   "BSE": "failed: BSE refused the request (HTTP 403)"
  },
  "known_symbols": [
