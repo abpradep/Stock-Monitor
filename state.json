@@ -653,7 +653,26 @@
   "bcc09e1ee583feea": "2026-12-06",
   "8e38265ae18a6fe7": "2026-12-06",
   "377d75bfd2b7aee1": "2026-12-06",
-  "14e59550ec7f52ea": "2026-12-06"
+  "14e59550ec7f52ea": "2026-12-06",
+  "a3f26bec16809eb3": "2026-12-06",
+  "cce89d9250d22b3f": "2026-12-06",
+  "342ab2d7b1db2893": "2026-12-06",
+  "2632fe2bc0729abf": "2026-12-06",
+  "b4034d29128449de": "2026-12-06",
+  "9205e43ef3729cec": "2026-12-06",
+  "034dab9a933b8204": "2026-12-06",
+  "bf07fa028017a53a": "2026-12-06",
+  "b828d11a7370a9e9": "2026-12-06",
+  "f69bd2725d623433": "2026-12-06",
+  "6963f54c222cdd49": "2026-12-06",
+  "7d63adf18ae3e39d": "2026-12-06",
+  "c137b84e2f4e677b": "2026-12-06",
+  "b92fc40d4c8d8d1f": "2026-12-06",
+  "9404b9fb33961186": "2026-12-06",
+  "d88a0a7278e55bba": "2026-12-06",
+  "5a14c61f52a55b90": "2026-12-06",
+  "291a404fac84a488": "2026-12-06",
+  "132a4b674f9bc735": "2026-12-06"
  },
  "price_alerted": {
   "2026-11-30": [
@@ -1064,6 +1083,41 @@
     "impact": "Neutral",
     "importance": 8,
     "time": "00:22"
+   },
+   {
+    "symbol": "JUBLPHARMA",
+    "event": "Earnings / results: Jubilant Pharmova Limited (JUBLPHARMA/INR) Earnings Date, Reports and Estimates",
+    "impact": "Neutral",
+    "importance": 7,
+    "time": "14:51"
+   },
+   {
+    "symbol": "PPLPHARMA",
+    "event": "Regulatory / legal: Piramal Pharma Closes USFDA Inspection at UK's Morpeth Facility with VAI Classification",
+    "impact": "Neutral",
+    "importance": 8,
+    "time": "14:51"
+   },
+   {
+    "symbol": "CYIENT",
+    "event": "Earnings / results: Cyient Limited (CYIENT/INR) Earnings Date, Reports and Estimates",
+    "impact": "Neutral",
+    "importance": 7,
+    "time": "14:51"
+   },
+   {
+    "symbol": "CARBORUNIV",
+    "event": "Earnings / results: Carborundum Universal Limited (CARBORUNIV/INR) Earnings Date, Reports and Estimates",
+    "impact": "Neutral",
+    "importance": 7,
+    "time": "14:51"
+   },
+   {
+    "symbol": "KPITTECH",
+    "event": "Earnings / results: KPIT Technologies Limited (KPITTECH/INR) Earnings Date, Reports and Estimates",
+    "impact": "Neutral",
+    "importance": 7,
+    "time": "14:52"
    }
   ]
  },
@@ -1160,11 +1214,17 @@
   "8e231fee54771158": "2026-12-05",
   "e3ae0c6d6437c989": "2026-12-05",
   "14139043e07aed6b": "2026-12-05",
-  "aabf94160e9643ba": "2026-12-06"
+  "aabf94160e9643ba": "2026-12-06",
+  "f69bd2725d623433": "2026-12-06",
+  "6963f54c222cdd49": "2026-12-06",
+  "1392ba0146a42ff2": "2026-12-06",
+  "9404b9fb33961186": "2026-12-06",
+  "d88a0a7278e55bba": "2026-12-06",
+  "5a14c61f52a55b90": "2026-12-06"
  },
- "last_report": "2026-12-06T00:23",
+ "last_report": "2026-12-06T14:52",
  "filing_sources": {
-  "checked": "2026-12-06 00:22",
+  "checked": "2026-12-06 14:51",
   "NSE": "ok: 0 filings for 0 stocks",
   "BSE": "failed: BSE refused the request (HTTP 403)"
  },
