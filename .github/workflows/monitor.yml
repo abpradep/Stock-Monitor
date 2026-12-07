@@ -2,9 +2,9 @@ name: stock-monitor
 
 on:
   schedule:
-    # 7 AM, 10 AM, 1 PM, 4 PM and 7 PM IST (01:30-13:30 UTC every 3 hours), every day.
+        # 8 AM IST (02:30 UTC), every day.
     # Each run sends any new alerts, then the Claude report.
-    - cron: "30 1-13/3 * * *"
+    - cron: "30 2 * * *"
   workflow_dispatch:
     inputs:
       mode:
