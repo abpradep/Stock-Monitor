@@ -1006,6 +1006,22 @@ def main():
     if mode == "test":
         send_telegram("✅ Stock monitor is connected. You'll get alerts here.")
         return
+    if mode == "claude":
+        # One tiny request to confirm the Claude API key works; result goes to Telegram.
+        if not ANTHROPIC_API_KEY:
+            msg = "❌ Claude API: ANTHROPIC_API_KEY secret is empty or missing."
+        else:
+            try:
+                resp = claude_client().messages.create(
+                    model=REPORT_MODEL, max_tokens=50, output_config={"effort": "low"},
+                    messages=[{"role": "user", "content": "Reply with just: OK"}])
+                reply = "".join(b.text for b in resp.content if b.type == "text").strip()
+                msg = f"✅ Claude API working ({resp.model}). Reply: {html.escape(reply[:40])}"
+            except Exception as ex:
+                msg = f"❌ Claude API error: {html.escape(f'{type(ex).__name__}: {ex}'[:300])}"
+        print(msg)
+        send_telegram(msg)
+        return
     if mode == "check":
         # Diagnostics only, nothing is sent: which stocks have prices, and filing sources.
         snap = get_snapshot()
