@@ -1,66 +1,5 @@
 {
  "seen": {
-  "f74a611fc7bc111d": "2026-12-05",
-  "2ddf785659eac277": "2026-12-05",
-  "392ba8fa6afc9b8f": "2026-12-05",
-  "f3710ed667151a1c": "2026-12-05",
-  "aeb7897723a3d8a1": "2026-12-05",
-  "a3699c191c8bbf69": "2026-12-05",
-  "1ab46e1786ead316": "2026-12-05",
-  "2c355f10b0ef860f": "2026-12-05",
-  "f47342df87c375c9": "2026-12-05",
-  "17643ff23445b104": "2026-12-05",
-  "325ace163cb4adf8": "2026-12-05",
-  "83d07f3d2a030967": "2026-12-05",
-  "d7256907bac7e2dd": "2026-12-05",
-  "263e9c23fa6673ea": "2026-12-05",
-  "6f6126a04eee0b7a": "2026-12-05",
-  "e76c5b4bd26a20c3": "2026-12-05",
-  "141b70bd05111506": "2026-12-05",
-  "d2399a6a919e8e3f": "2026-12-05",
-  "8c4e63aac86fdbf7": "2026-12-05",
-  "d815b8ff200e4298": "2026-12-05",
-  "08ca5f090969d070": "2026-12-05",
-  "590a8eaea2d217d6": "2026-12-05",
-  "1dc08626f69d77f8": "2026-12-05",
-  "21f8d9e666c1f31c": "2026-12-05",
-  "e3b1a033e900b63b": "2026-12-05",
-  "9d0dc520fe7c59c2": "2026-12-05",
-  "455b378f8a27f8c5": "2026-12-05",
-  "cc56a6a3eb25585d": "2026-12-05",
-  "a52eb286ab14a10e": "2026-12-05",
-  "68725b9968dedf09": "2026-12-05",
-  "3da57317da302e59": "2026-12-05",
-  "20d2b7e2189ed951": "2026-12-05",
-  "e813de45a8b160a4": "2026-12-05",
-  "2eca0ddf07a6434b": "2026-12-05",
-  "7a90fcc7c132741e": "2026-12-05",
-  "5e914533205c3001": "2026-12-05",
-  "4bb7c816d3f795d1": "2026-12-05",
-  "96c6b3904efa5b6d": "2026-12-05",
-  "bf92043e7dd9e86d": "2026-12-05",
-  "2b5f71114db8f66a": "2026-12-05",
-  "8e231fee54771158": "2026-12-05",
-  "a18b9561fd24e5a1": "2026-12-05",
-  "e3ae0c6d6437c989": "2026-12-05",
-  "ac5b34fb78e00631": "2026-12-05",
-  "f676c4a76847f047": "2026-12-05",
-  "9d8843430b7b6c44": "2026-12-05",
-  "3769fd28b989c841": "2026-12-05",
-  "f19c5244cd8088ff": "2026-12-05",
-  "f711f8bf72297d55": "2026-12-05",
-  "355b9af81bfb7e75": "2026-12-05",
-  "4478110ede663be1": "2026-12-05",
-  "14139043e07aed6b": "2026-12-05",
-  "70391adf094871ca": "2026-12-05",
-  "f1f5dc09a803d187": "2026-12-05",
-  "d12a0aeceb645aa1": "2026-12-05",
-  "079b3f4a4c2cea33": "2026-12-05",
-  "c294d5d36adb8d7f": "2026-12-05",
-  "c0afae6509db5a0c": "2026-12-05",
-  "490593fff4ffb361": "2026-12-05",
-  "24949b2632bc8881": "2026-12-05",
-  "2e64a3ce69fe9c41": "2026-12-05",
   "2aa1f66cd1f4e183": "2026-12-06",
   "65ffc39875fb88b1": "2026-12-06",
   "852bb4c4ddbdccb2": "2026-12-06",
@@ -558,7 +497,38 @@
   "d739a6770c2f7df8": "2026-12-12",
   "9521a1fbbdeb385b": "2026-12-12",
   "f8e284eced3ad82a": "2026-12-12",
-  "b3b91d6fd34986f2": "2026-12-12"
+  "b3b91d6fd34986f2": "2026-12-12",
+  "16006cd22384093d": "2026-12-13",
+  "c03283b28c8e6f8b": "2026-12-13",
+  "6d2d9beebc599d20": "2026-12-13",
+  "f54bf3bbe27ad3cd": "2026-12-13",
+  "6f14453bdfcbe157": "2026-12-13",
+  "a5daf7fe837e0e97": "2026-12-13",
+  "29a92cb9662d52c2": "2026-12-13",
+  "c6d80fc282188a4f": "2026-12-13",
+  "54a9c0ac318ba23c": "2026-12-13",
+  "04acd7d9517bb9c8": "2026-12-13",
+  "92828d577358f34a": "2026-12-13",
+  "0ba38c5d79bf8939": "2026-12-13",
+  "b2c3e8dc086a4c56": "2026-12-13",
+  "7f3f200520b586c7": "2026-12-13",
+  "cc6197f11937f023": "2026-12-13",
+  "dbb796e51ffa54e2": "2026-12-13",
+  "f058f99039ba9d0b": "2026-12-13",
+  "e856db0e0a7fe202": "2026-12-13",
+  "d4069cb120f7bde2": "2026-12-13",
+  "c8c236f670910df8": "2026-12-13",
+  "88c290e9f4123041": "2026-12-13",
+  "bfe1287416725fbb": "2026-12-13",
+  "33598bdd5357d2e2": "2026-12-13",
+  "a8d32b9025d72625": "2026-12-13",
+  "1886cca339fe03cc": "2026-12-13",
+  "f539f2743fbd6a1e": "2026-12-13",
+  "63843f99ba874ea2": "2026-12-13",
+  "1faa54bfdf1324e6": "2026-12-13",
+  "4c5938ef3fa2c0b5": "2026-12-13",
+  "6193b84f4e59acbd": "2026-12-13",
+  "f8363671dda132d2": "2026-12-13"
  },
  "price_alerted": {
   "2026-12-07": [
@@ -588,43 +558,6 @@
   ]
  },
  "events": {
-  "2026-12-05": [
-   {
-    "symbol": "NORTHARC",
-    "event": "Analyst action: Northern ARC Capital Ltd Upgraded to Hold on Improved Quality and Technicals",
-    "impact": "Bullish",
-    "importance": 6,
-    "time": "15:10"
-   },
-   {
-    "symbol": "INFOBEAN",
-    "event": "Earnings / results: InfoBeans Q2FY27 Results: Net profit up 16%, revenue grows 28% YoY",
-    "impact": "Bullish",
-    "importance": 7,
-    "time": "15:10"
-   },
-   {
-    "symbol": "FDC",
-    "event": "Corporate action: FDC Limited (NSE:FDC) Completes \u20b9120 Crore Buyback, Settlement Done",
-    "impact": "Bullish",
-    "importance": 5,
-    "time": "15:10"
-   },
-   {
-    "symbol": "CYIENT",
-    "event": "M&A / stake change: Cyient dissolves Finnish subsidiary Sentiec Oyj after merger with Citec (+2 more stories)",
-    "impact": "Neutral",
-    "importance": 8,
-    "time": "15:10"
-   },
-   {
-    "symbol": "AARTIPHARM",
-    "event": "Earnings / results: Aarti Pharmalabs\u2019 Xanthine Revenue Stands at \u20b9306 Cr; Here\u2019s How It Plans to Grow It to \u20b91,500 Cr",
-    "impact": "Neutral",
-    "importance": 7,
-    "time": "15:10"
-   }
-  ],
   "2026-12-06": [
    {
     "symbol": "JMFINANCIL",
@@ -888,18 +821,20 @@
     "importance": 6,
     "time": "22:34"
    }
+  ],
+  "2026-12-13": [
+   {
+    "symbol": "CARBORUNIV",
+    "event": "CUMI plans a $141m silicon carbide wafer manufacturing plant, with its MD saying SiC wafers are a starting point for more opportunities in the value chain",
+    "impact": "Bullish",
+    "importance": 7,
+    "time": "21:47"
+   }
   ]
  },
  "bse_codes": {},
  "filings_primed": true,
  "reported_news": {
-  "83d07f3d2a030967": "2026-12-05",
-  "263e9c23fa6673ea": "2026-12-05",
-  "455b378f8a27f8c5": "2026-12-05",
-  "2b5f71114db8f66a": "2026-12-05",
-  "8e231fee54771158": "2026-12-05",
-  "e3ae0c6d6437c989": "2026-12-05",
-  "14139043e07aed6b": "2026-12-05",
   "aabf94160e9643ba": "2026-12-06",
   "f69bd2725d623433": "2026-12-06",
   "6963f54c222cdd49": "2026-12-06",
@@ -973,12 +908,16 @@
   "0275fc1d1d8487d2": "2026-12-12",
   "9dd35d0575479740": "2026-12-12",
   "1725aae25ad7b50d": "2026-12-12",
-  "1ab6e33c201e7a39": "2026-12-12"
+  "1ab6e33c201e7a39": "2026-12-12",
+  "54a9c0ac318ba23c": "2026-12-13",
+  "92828d577358f34a": "2026-12-13",
+  "33598bdd5357d2e2": "2026-12-13",
+  "f539f2743fbd6a1e": "2026-12-13"
  },
- "last_report": "2026-12-12T22:34",
+ "last_report": "2026-12-13T21:47",
  "filing_sources": {
-  "checked": "2026-12-12 22:34",
-  "NSE": "ok: 12 filings for 8 stocks",
+  "checked": "2026-12-13 21:46",
+  "NSE": "ok: 1 filings for 1 stocks",
   "BSE": "failed: BSE refused the request (HTTP 403)"
  },
  "known_symbols": [
