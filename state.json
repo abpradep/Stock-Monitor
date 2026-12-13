@@ -924,7 +924,7 @@
  },
  "last_report": "2026-12-13T23:43",
  "filing_sources": {
-  "checked": "2026-12-13 23:42",
+  "checked": "2026-12-13 23:47",
   "NSE": "ok: 1 filings for 1 stocks",
   "BSE": "failed: BSE refused the request (HTTP 403)"
  },
@@ -967,12 +967,12 @@
   "VOEPL"
  ],
  "price_status": {
-  "checked": "2026-10-21 23:31",
-  "found": 35,
-  "missing": [
+  "checked": "2026-12-13 23:47",
+  "found": 36,
+  "missing": [],
+  "from_nse": [
    "JAYBEE"
   ],
-  "from_nse": [],
-  "KARBON": 103.05
+  "KARBON": 89.9
  }
 }
