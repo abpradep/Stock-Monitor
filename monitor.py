@@ -826,6 +826,10 @@ Rules:
 - Use only the data provided. Don't invent results, targets or events.
 - "view" is the near-term (days to weeks) read from the price action and news, not a buy/sell call.
 - "summary" explains what happened and why it matters, in 1-2 sentences.
+- "details": for a Bullish or Bearish view, 3-4 short bullet points with more depth: the key
+  numbers (results growth, order size, deal value, price/volume move), what drives the impact,
+  the main risk or counterpoint, and how big the impact could be. Each bullet under ~25 words.
+  For a Neutral view, return an empty list.
 - "watch" is the one concrete thing to check next (a level, a filing, an event, a date)."""
 
 REPORT_SCHEMA = {
@@ -841,9 +845,10 @@ REPORT_SCHEMA = {
                     "symbol": {"type": "string"},
                     "view": {"type": "string", "enum": ["Bullish", "Bearish", "Neutral"]},
                     "summary": {"type": "string"},
+                    "details": {"type": "array", "items": {"type": "string"}},
                     "watch": {"type": "string"},
                 },
-                "required": ["symbol", "view", "summary", "watch"],
+                "required": ["symbol", "view", "summary", "details", "watch"],
                 "additionalProperties": False,
             },
         },
@@ -945,7 +950,10 @@ def format_report(now, slot, snap, crucial, r):
             block = [f"{icon.get(s['view'], '⚪')} <b>{e(sym)}</b>  ·  {e(s['view'])}"]
             if price_line(sym):
                 block.append(price_line(sym))
-            block += [f"📝 {e(s['summary'])}", f"👀 <i>{e(s['watch'])}</i>"] + filing_links(sym)
+            block.append(f"📝 {e(s['summary'])}")
+            if s["view"] in ("Bullish", "Bearish"):  # more depth on the green and red calls
+                block += [f"   ▸ {e(d)}" for d in s.get("details", [])[:4]]
+            block += [f"👀 <i>{e(s['watch'])}</i>"] + filing_links(sym)
             blocks.append("\n".join(block))
     elif crucial:
         blocks.append("⚠️ <b>FLAGGED SINCE LAST REPORT</b>")
