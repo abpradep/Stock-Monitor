@@ -148,6 +148,47 @@ def nse_session():
     return s
 
 
+# NSE has renamed its history fields over time (CH_CLOSING_PRICE, chClosingPrice, ...).
+# Names are compared lowercased with symbols and a leading "ch" removed.
+NSE_FIELDS = {
+    "Open": ("openingprice", "openprice", "open"),
+    "High": ("tradehighprice", "highprice", "high"),
+    "Low": ("tradelowprice", "lowprice", "low"),
+    "Close": ("closingprice", "closeprice", "close"),
+    "Volume": ("tottradedqty", "totaltradedquantity", "tottradeqty", "volume"),
+    "Date": ("timestamp", "mtimestamp", "tradedate", "date"),
+}
+
+
+def nse_rows_to_df(rows):
+    """NSE history rows -> DataFrame like Yahoo's, or None if close/date can't be found."""
+    def norm(k):
+        k = re.sub(r"[^a-z]", "", k.lower())
+        return k[2:] if k.startswith("ch") else k
+
+    def num(v):
+        try:
+            return float(str(v).replace(",", ""))
+        except (TypeError, ValueError):
+            return float("nan")
+
+    cols = {}
+    for col, names in NSE_FIELDS.items():
+        keys = {norm(k): k for k in rows[0]}
+        key = next((keys[n] for n in names if n in keys), None)
+        cols[col] = [x.get(key) for x in rows] if key else None
+    if cols["Close"] is None or cols["Date"] is None:
+        return None
+    close = [num(v) for v in cols["Close"]]
+    df = pd.DataFrame({
+        c: ([num(v) for v in cols[c]] if cols[c] else (close if c != "Volume" else [0.0] * len(rows)))
+        for c in ("Open", "High", "Low", "Close", "Volume")
+    }, index=pd.to_datetime(cols["Date"], format="mixed", dayfirst=True))
+    df.index = df.index.tz_localize(None).normalize()
+    df = df[~df.index.duplicated()].sort_index()
+    return df.dropna(subset=["Close"])
+
+
 def nse_history(session, symbol, days):
     """Daily prices from NSE for the last `days` days, as a DataFrame like Yahoo's.
     Tries the main board series first, then the SME ones. None if NSE has nothing."""
@@ -168,15 +209,11 @@ def nse_history(session, symbol, days):
             rows += chunk
             to = frm - dt.timedelta(days=1)
         if rows:
-            df = pd.DataFrame({
-                "Open": [x["CH_OPENING_PRICE"] for x in rows],
-                "High": [x["CH_TRADE_HIGH_PRICE"] for x in rows],
-                "Low": [x["CH_TRADE_LOW_PRICE"] for x in rows],
-                "Close": [x["CH_CLOSING_PRICE"] for x in rows],
-                "Volume": [x["CH_TOT_TRADED_QTY"] for x in rows],
-            }, index=pd.to_datetime([x["CH_TIMESTAMP"] for x in rows]))
-            df = df[~df.index.duplicated()].sort_index().astype(float)
-            return df.dropna(subset=["Close"])
+            df = nse_rows_to_df(rows)
+            if df is None:
+                print(f"NSE price history for {symbol}: unrecognised fields {sorted(rows[0])}")
+                return None
+            return df
     return None
 
 
