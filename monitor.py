@@ -85,6 +85,8 @@ WATCHLIST = {
     "CONCORDBIO": ("Concord Biotech", ["Concord Biotech"]),
     "SONACOMS": ("Sona BLW Precision Forgings", ["Sona BLW", "Sona Comstar"]),
     "EUREKAFORB": ("Eureka Forbes", ["Eureka Forbes"]),
+    "EQUITASBNK": ("Equitas Small Finance Bank", ["Equitas Small Finance", "Equitas SFB", "Equitas Bank", "Equitas"]),
+    "JUBLINGREA": ("Jubilant Ingrevia", ["Jubilant Ingrevia", "Ingrevia"]),
 }
 
 # Stocks not on NSE: Yahoo Finance tickers to try, in order, instead of SYMBOL.NS.
@@ -235,6 +237,7 @@ BSE_CODES = {
     "CYIENT": "532175", "DENTA": "544345", "ENTERO": "544122", "CARBORUNIV": "513375",
     "NATCOPHARM": "524816", "HINDWAREAP": "542905", "KARBON": "544511", "AARTIPHARM": "543748",
     "KPITTECH": "542651", "CONCORDBIO": "543960", "SONACOMS": "543300", "EUREKAFORB": "543482",
+    "EQUITASBNK": "543243", "JUBLINGREA": "543271",
 }
 
 # Headlines matching these are skipped even if they mention a watched company.
