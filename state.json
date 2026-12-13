@@ -924,7 +924,7 @@
  },
  "last_report": "2026-12-13T23:43",
  "filing_sources": {
-  "checked": "2026-12-13 23:47",
+  "checked": "2026-12-13 23:49",
   "NSE": "ok: 1 filings for 1 stocks",
   "BSE": "failed: BSE refused the request (HTTP 403)"
  },
@@ -967,8 +967,8 @@
   "VOEPL"
  ],
  "price_status": {
-  "checked": "2026-12-13 23:47",
-  "found": 36,
+  "checked": "2026-12-13 23:49",
+  "found": 38,
   "missing": [],
   "from_nse": [
    "JAYBEE"
