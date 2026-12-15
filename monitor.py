@@ -1102,6 +1102,10 @@ def main():
                                  "from_nse": sorted(PRICES_FROM_NSE),
                                  **{s: snap[s]["close"] for s in YAHOO_TICKERS if s in snap}}
         print(state["price_status"], state["filing_sources"])
+        # Last 4 daily closes per stock, to check what the price data actually shows.
+        for sym, df in sorted(download_prices("10d").items()):
+            tail = df.tail(4)
+            print(f"{sym:<11}", "  ".join(f"{d:%d-%b} {c:,.2f}" for d, c in zip(tail.index, tail["Close"])))
     elif mode == "summary":
         daily_summary(state, today)
     elif mode == "report":
