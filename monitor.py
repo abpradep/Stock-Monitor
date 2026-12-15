@@ -150,7 +150,7 @@ def download_prices(period):
                 PRICES_FROM_NSE.add(sym)
         for sym in stale:
             try:
-                recent = nse_history(session, sym, 20)
+                recent = nse_history(session, sym, 20, want=trading - have[sym])
             except Exception as ex:
                 print(f"NSE gap fill failed for {sym}: {ex}")
                 continue
@@ -159,6 +159,9 @@ def download_prices(period):
                 y.index = pd.DatetimeIndex(y.index).tz_localize(None).normalize()
                 frames[sym] = y.combine_first(recent[["Open", "High", "Low", "Close", "Volume"]])
                 PRICES_GAP_FILLED.add(sym)
+            still = trading - set(frames[sym].index)
+            if still:
+                print(f"{sym}: no price on {', '.join(f'{d:%d %b}' for d in sorted(still))} from Yahoo or NSE")
     return frames
 
 
@@ -188,6 +191,15 @@ NSE_FIELDS = {
 }
 
 
+def nse_date(v):
+    """NSE dates come as 2026-12-11, 11-Dec-2026 or 11-12-2026: year-first is ISO,
+    anything else is day-first."""
+    v = str(v).strip()
+    if re.match(r"\d{4}-\d{2}-\d{2}", v):
+        return pd.Timestamp(v[:10])
+    return pd.to_datetime(v, dayfirst=True)
+
+
 def nse_rows_to_df(rows):
     """NSE history rows -> DataFrame like Yahoo's, or None if close/date can't be found."""
     def norm(k):
@@ -211,15 +223,18 @@ def nse_rows_to_df(rows):
     df = pd.DataFrame({
         c: ([num(v) for v in cols[c]] if cols[c] else (close if c != "Volume" else [0.0] * len(rows)))
         for c in ("Open", "High", "Low", "Close", "Volume")
-    }, index=pd.to_datetime(cols["Date"], format="mixed", dayfirst=True))
+    }, index=pd.DatetimeIndex([nse_date(v) for v in cols["Date"]]))
     df.index = df.index.tz_localize(None).normalize()
     df = df[~df.index.duplicated()].sort_index()
     return df.dropna(subset=["Close"])
 
 
-def nse_history(session, symbol, days):
+def nse_history(session, symbol, days, want=None):
     """Daily prices from NSE for the last `days` days, as a DataFrame like Yahoo's.
-    Tries the main board series first, then the SME ones. None if NSE has nothing."""
+    Tries the main board series first, then the SME ones. None if NSE has nothing.
+    With `want` (a set of dates), keeps adding series until those dates are covered,
+    since a stock can move from EQ to the BE (trade-for-trade) series, e.g. after circuits."""
+    found = None
     end = dt.datetime.now(IST).date()
     start = end - dt.timedelta(days=days)
     for series in ("EQ", "SM", "ST", "BE"):
@@ -240,9 +255,13 @@ def nse_history(session, symbol, days):
             df = nse_rows_to_df(rows)
             if df is None:
                 print(f"NSE price history for {symbol}: unrecognised fields {sorted(rows[0])}")
-                return None
-            return df
-    return None
+                return found
+            if not want:
+                return df
+            found = df if found is None else found.combine_first(df)
+            if not (want - set(found.index)):
+                return found
+    return found
 
 
 # Other listed companies whose names contain a watched company's name. These
@@ -840,7 +859,8 @@ def scan_prices(state, today, news=None):
     done = state.setdefault("price_alerted", {}).setdefault(today.isoformat(), [])
     for m in moves:
         sym, pct, vol_x = m["symbol"], m["pct"], m["vol_x"]
-        if abs(pct) >= PRICE_MOVE_PCT and f"{sym}:price" not in done:
+        # A 5% circuit can come out as -4.9996%, so allow for rounding; circuits always alert.
+        if (abs(pct) >= PRICE_MOVE_PCT - 0.01 or m.get("circuit")) and f"{sym}:price" not in done:
             done.append(f"{sym}:price")
             label = f"{'🔻' if pct < 0 else '🔺'} {m['circuit']}: " if m.get("circuit") else ""
             a = {
