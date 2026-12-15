@@ -774,7 +774,7 @@
  },
  "last_report": "2026-12-14T23:20",
  "filing_sources": {
-  "checked": "2026-12-15 12:11",
+  "checked": "2026-12-15 12:14",
   "NSE": "ok: 4 filings for 4 stocks",
   "BSE": "failed: BSE refused the request (HTTP 403)"
  },
@@ -819,11 +819,16 @@
   "VOEPL"
  ],
  "price_status": {
-  "checked": "2026-12-15 12:11",
+  "checked": "2026-12-15 12:14",
   "found": 38,
   "missing": [],
   "from_nse": [
+   "INFOBEAN",
    "JAYBEE"
+  ],
+  "gap_filled_from_nse": [
+   "ALLETEC",
+   "HINDWAREAP"
   ],
   "KARBON": 90.8
  }
