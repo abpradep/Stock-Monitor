@@ -791,7 +791,10 @@ def get_price_moves(today):
         close, high, low = float(last["Close"]), float(last["High"]), float(last["Low"])
         # Indian stocks have price bands of 2/5/10/20%. Closing at the day's low (high)
         # after a fall (rise) of about a band's size means it was locked in a circuit.
-        band = next((b for b in (2, 5, 10, 20) if abs(abs(pct) - b) <= 0.35), None)
+        # Circuit prices land exactly on the band, give or take one 5-paise price tick,
+        # so a stock merely trading at its day's low (e.g. -2.1%) isn't a circuit.
+        tol = 0.02 + 0.05 / prev["Close"] * 100
+        band = next((b for b in (2, 5, 10, 20) if abs(abs(pct) - b) <= tol), None)
         circuit = None
         if band and pct < 0 and close <= low * 1.001:
             circuit = f"Lower circuit ({band}%)"
@@ -864,7 +867,8 @@ def scan_prices(state, today, news=None):
             done.append(f"{sym}:price")
             label = f"{'🔻' if pct < 0 else '🔺'} {m['circuit']}: " if m.get("circuit") else ""
             a = {
-                "event": f"{label}Price {pct:+.1f}% today at ₹{m['close']:,.2f} (volume {vol_x:.1f}x 20-day avg)",
+                "event": f"{label}Price {pct:+.1f}% today at ₹{m['close']:,.2f}"
+                         + (f" (volume {vol_x:.1f}x 20-day avg)" if vol_x >= 0.05 else ""),
                 "impact": "Bullish (price action)" if pct > 0 else "Bearish (price action)",
                 "reason": "Large one-day move. Check whether news or a filing explains it; "
                           "moves without news can reverse.",
