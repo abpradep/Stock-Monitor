@@ -120,10 +120,19 @@ def download_prices(period):
             frames[sym] = df
     missing = [s for s in WATCHLIST if s not in frames]
     # Yahoo sometimes leaves out recent days for some stocks (e.g. 14 Dec 2026 was
-    # missing for Raymond on its lower-circuit day). A stock whose last candle is older
-    # than the newest candle among the other stocks gets its recent days from NSE.
-    latest = max((df.index[-1] for df in frames.values()), default=None)
-    stale = [s for s, df in frames.items() if latest is not None and df.index[-1] < latest]
+    # missing for Raymond on its lower-circuit day). A trading day is any of the last
+    # 10 calendar days that at least half the stocks have a candle for; a stock missing
+    # one of those days gets its recent days from NSE.
+    day = lambda ts: pd.Timestamp(ts).tz_localize(None).normalize() if pd.Timestamp(ts).tzinfo else pd.Timestamp(ts).normalize()
+    have = {s: {day(t) for t in df.index[-15:]} for s, df in frames.items()}
+    counts = {}
+    for dates in have.values():
+        for d in dates:
+            counts[d] = counts.get(d, 0) + 1
+    newest = max(counts, default=None)
+    trading = {d for d, n in counts.items()
+               if n >= len(frames) / 2 and d >= newest - pd.Timedelta(days=10)}
+    stale = [s for s, dates in have.items() if trading - dates]
     if missing or stale:
         try:
             session = nse_session()
