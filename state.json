@@ -774,7 +774,7 @@
  },
  "last_report": "2026-12-14T23:20",
  "filing_sources": {
-  "checked": "2026-12-15 12:15",
+  "checked": "2026-12-15 12:17",
   "NSE": "ok: 4 filings for 4 stocks",
   "BSE": "failed: BSE refused the request (HTTP 403)"
  },
@@ -819,16 +819,34 @@
   "VOEPL"
  ],
  "price_status": {
-  "checked": "2026-12-15 12:15",
+  "checked": "2026-12-15 12:17",
   "found": 38,
   "missing": [],
   "from_nse": [
-   "EQUITASBNK",
    "JAYBEE"
   ],
   "gap_filled_from_nse": [
+   "AARTIPHARM",
+   "ALIVUS",
    "ALLETEC",
-   "HINDWAREAP"
+   "ARMANFIN",
+   "BAJAJHCARE",
+   "BIRLANU",
+   "CONCORDBIO",
+   "DENTA",
+   "EUREKAFORB",
+   "HINDWAREAP",
+   "INFOBEAN",
+   "JUBLINGREA",
+   "PDSL",
+   "PENIND",
+   "PRAJIND",
+   "RAYMOND",
+   "SHIVALIK",
+   "SOLARA",
+   "SYNGENE",
+   "UNIPARTS",
+   "VOEPL"
   ],
   "KARBON": 90.8
  }
