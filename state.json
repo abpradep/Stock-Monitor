@@ -1,79 +1,5 @@
 {
  "seen": {
-  "f244c99ef1548d08": "2026-12-07",
-  "faab4314e80cb642": "2026-12-07",
-  "db2e58c835d5ebf0": "2026-12-07",
-  "4bb092ae2d10276a": "2026-12-07",
-  "fea1f5fe84160369": "2026-12-07",
-  "6a86ecc903d53788": "2026-12-07",
-  "ca57839027cd33b8": "2026-12-07",
-  "0712464c86026516": "2026-12-07",
-  "d4fd5191516b5f8b": "2026-12-07",
-  "ba643431274855ec": "2026-12-07",
-  "99884a4a4fb1a087": "2026-12-07",
-  "4145cd78dae498df": "2026-12-07",
-  "abddb97561271ce7": "2026-12-07",
-  "4e51c321600dc51f": "2026-12-07",
-  "9d8201ead296a3f5": "2026-12-07",
-  "a296c225bcecc014": "2026-12-07",
-  "9eeaecf195eaa985": "2026-12-07",
-  "9b9eeaa5dcf7a851": "2026-12-07",
-  "4bf1879631edcd96": "2026-12-07",
-  "daa545d8d15d50c0": "2026-12-07",
-  "4a6a80a7df3c9950": "2026-12-07",
-  "b97fe84d5edb122c": "2026-12-07",
-  "4d7bba1e67e26fef": "2026-12-07",
-  "0fe668306a95bc41": "2026-12-07",
-  "0a766d53bb657c52": "2026-12-07",
-  "e1e8cd9b4be9c966": "2026-12-07",
-  "0887753e1ed9730a": "2026-12-07",
-  "325e5c82baaf9bbe": "2026-12-07",
-  "4fe808fe9c42f9f9": "2026-12-07",
-  "2fd6fa71616bd0ed": "2026-12-07",
-  "157ebb90d3b9ff75": "2026-12-07",
-  "4c062ff67747548f": "2026-12-07",
-  "273e467af529bfba": "2026-12-07",
-  "e98013d7225789e6": "2026-12-07",
-  "d8d8aa5bf766f12f": "2026-12-07",
-  "c522846d19aea541": "2026-12-07",
-  "821ffb91cf044f7c": "2026-12-07",
-  "9640f90d2edd7103": "2026-12-07",
-  "a216bea776ae7535": "2026-12-07",
-  "42219bd1d3b6f3e1": "2026-12-07",
-  "1b64c2a9f1ca16e7": "2026-12-07",
-  "bd9cbb997861a4a5": "2026-12-07",
-  "90ad0b04273a3967": "2026-12-07",
-  "b1a60c8c964bbad9": "2026-12-07",
-  "34301922dd090c09": "2026-12-07",
-  "74c288cc1dbf1818": "2026-12-07",
-  "cdae3479b3901b18": "2026-12-07",
-  "8cd29e0ca51d16af": "2026-12-07",
-  "58f3501a85bf32f2": "2026-12-07",
-  "831ba661c4cedf09": "2026-12-07",
-  "56e14fd48e3b83ab": "2026-12-07",
-  "4212d9fea43708cd": "2026-12-07",
-  "46bf2784e4e14c3a": "2026-12-07",
-  "601447879e72b1de": "2026-12-07",
-  "ab65c399e4f34e7f": "2026-12-07",
-  "9eb223566d0bd659": "2026-12-07",
-  "719e5b520d6ca32a": "2026-12-07",
-  "fa9f832adac6a4af": "2026-12-07",
-  "e55577ef34f0be15": "2026-12-07",
-  "11b0e0f4af6ce4e9": "2026-12-07",
-  "25ad2153ff050632": "2026-12-07",
-  "08bc1f1f4c8f7ed1": "2026-12-07",
-  "b4d5e495de249449": "2026-12-07",
-  "fb939bc4babd9938": "2026-12-07",
-  "0e8b5703496d922f": "2026-12-07",
-  "4d25bf2632dc2e9e": "2026-12-07",
-  "e483dbdfbe0466b1": "2026-12-07",
-  "9775bd4edbc2d32b": "2026-12-07",
-  "c18bc9846bd7dd49": "2026-12-07",
-  "97c4d72732bfcbd8": "2026-12-07",
-  "896deda38a3d643d": "2026-12-07",
-  "7772b1e4519b07ae": "2026-12-07",
-  "fe73439ebef65011": "2026-12-07",
-  "2fa05e3f7ccd8cad": "2026-12-07",
   "62c9cfab867bd4b1": "2026-12-08",
   "4bec6111a4e6dee6": "2026-12-08",
   "ea9ff61a1aecdbce": "2026-12-08",
@@ -593,17 +519,6 @@
   "e18387c755924b8f": "2026-12-14"
  },
  "price_alerted": {
-  "2026-12-07": [
-   "LAURUSLABS:price",
-   "PDSL:price",
-   "RAYMOND:price",
-   "RBA:price",
-   "PENIND:price",
-   "JUBLPHARMA:price",
-   "KARBON:volume",
-   "KPITTECH:price",
-   "CONCORDBIO:volume"
-  ],
   "2026-12-08": [
    "KARBON:volume"
   ],
@@ -625,113 +540,6 @@
   ]
  },
  "events": {
-  "2026-12-07": [
-   {
-    "symbol": "RBA",
-    "event": "Sharp price move: Restaurant Brands Asia Ltd Sees Exceptional Volume Surge Amid Mixed Technical Signals",
-    "impact": "Bullish",
-    "importance": 6,
-    "time": "00:20"
-   },
-   {
-    "symbol": "CYIENT",
-    "event": "Earnings / results: Cyient Stock Correction Tracks 21% FY2026 Operating Profit Fall",
-    "impact": "Bearish",
-    "importance": 7,
-    "time": "00:20"
-   },
-   {
-    "symbol": "LAURUSLABS",
-    "event": "Sharp price move: Laurus Labs, Sai Life, Wockhardt, Dr Reddy\u2019s shares surge up to 8% \u2013 what\u2019s powering pharma stocks on Dec 7?",
-    "impact": "Bullish",
-    "importance": 6,
-    "time": "15:55"
-   },
-   {
-    "symbol": "INFOBEAN",
-    "event": "Regulatory / legal: [NSE filing] Clarification - Financial Results: The Exchange has sought clarification from InfoBeans Techno. Ltd. for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the C\u2026",
-    "impact": "Neutral",
-    "importance": 8,
-    "time": "15:55"
-   },
-   {
-    "symbol": "RAYMOND",
-    "event": "Earnings / results: Raymond's aftermarket business scales up to 1,650+ SKUs, eyes \u20b9300 crore revenue (+3 more stories)",
-    "impact": "Neutral",
-    "importance": 8,
-    "time": "15:55"
-   },
-   {
-    "symbol": "KPITTECH",
-    "event": "Sharp price move: KPIT Tech shares jumps 8%, the most since January 2025 as IT stocks rebound - CNBC TV18 (+3 more stories)",
-    "impact": "Bullish",
-    "importance": 7,
-    "time": "15:55"
-   },
-   {
-    "symbol": "LAURUSLABS",
-    "event": "Price +6.2% today at \u20b92,752.00 (volume 1.6x 20-day avg)",
-    "impact": "Bullish (price action)",
-    "importance": 6,
-    "time": "15:55"
-   },
-   {
-    "symbol": "PDSL",
-    "event": "Price +5.1% today at \u20b9489.05 (volume 1.6x 20-day avg)",
-    "impact": "Bullish (price action)",
-    "importance": 6,
-    "time": "15:55"
-   },
-   {
-    "symbol": "RAYMOND",
-    "event": "Price +6.5% today at \u20b91,383.40 (volume 2.2x 20-day avg)",
-    "impact": "Bullish (price action)",
-    "importance": 6,
-    "time": "15:55"
-   },
-   {
-    "symbol": "RBA",
-    "event": "Price +6.4% today at \u20b996.12 (volume 4.4x 20-day avg)",
-    "impact": "Bullish (price action)",
-    "importance": 6,
-    "time": "15:55"
-   },
-   {
-    "symbol": "PENIND",
-    "event": "Price +5.1% today at \u20b9174.50 (volume 2.0x 20-day avg)",
-    "impact": "Bullish (price action)",
-    "importance": 6,
-    "time": "15:55"
-   },
-   {
-    "symbol": "JUBLPHARMA",
-    "event": "Price +6.7% today at \u20b91,015.55 (volume 2.2x 20-day avg)",
-    "impact": "Bullish (price action)",
-    "importance": 6,
-    "time": "15:55"
-   },
-   {
-    "symbol": "KARBON",
-    "event": "Unusual volume: 2.5x 20-day avg (price +1.9%)",
-    "impact": "Neutral",
-    "importance": 5,
-    "time": "15:55"
-   },
-   {
-    "symbol": "KPITTECH",
-    "event": "Price +7.1% today at \u20b9547.90 (volume 17.3x 20-day avg)",
-    "impact": "Bullish (price action)",
-    "importance": 6,
-    "time": "15:55"
-   },
-   {
-    "symbol": "CONCORDBIO",
-    "event": "Unusual volume: 3.4x 20-day avg (price -1.8%)",
-    "impact": "Neutral",
-    "importance": 5,
-    "time": "15:55"
-   }
-  ],
   "2026-12-08": [
    {
     "symbol": "SOLARA",
@@ -895,21 +703,6 @@
  "bse_codes": {},
  "filings_primed": true,
  "reported_news": {
-  "ca57839027cd33b8": "2026-12-07",
-  "a296c225bcecc014": "2026-12-07",
-  "b97fe84d5edb122c": "2026-12-07",
-  "d8d8aa5bf766f12f": "2026-12-07",
-  "c522846d19aea541": "2026-12-07",
-  "9640f90d2edd7103": "2026-12-07",
-  "a216bea776ae7535": "2026-12-07",
-  "42219bd1d3b6f3e1": "2026-12-07",
-  "1b64c2a9f1ca16e7": "2026-12-07",
-  "9eb223566d0bd659": "2026-12-07",
-  "c18bc9846bd7dd49": "2026-12-07",
-  "97c4d72732bfcbd8": "2026-12-07",
-  "896deda38a3d643d": "2026-12-07",
-  "7772b1e4519b07ae": "2026-12-07",
-  "fe73439ebef65011": "2026-12-07",
   "98fe59f16cf5a76c": "2026-12-08",
   "43809ff18dc2c22c": "2026-12-08",
   "da222ee42c340559": "2026-12-08",
@@ -981,8 +774,8 @@
  },
  "last_report": "2026-12-14T23:20",
  "filing_sources": {
-  "checked": "2026-12-14 23:20",
-  "NSE": "failed: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/corporate-announcements?index=equities&from_date=13-12-2026&to_date=14-12-2026",
+  "checked": "2026-12-15 12:11",
+  "NSE": "ok: 4 filings for 4 stocks",
   "BSE": "failed: BSE refused the request (HTTP 403)"
  },
  "known_symbols": [
@@ -1026,12 +819,12 @@
   "VOEPL"
  ],
  "price_status": {
-  "checked": "2026-12-13 23:49",
+  "checked": "2026-12-15 12:11",
   "found": 38,
   "missing": [],
   "from_nse": [
    "JAYBEE"
   ],
-  "KARBON": 89.9
+  "KARBON": 90.8
  }
 }
