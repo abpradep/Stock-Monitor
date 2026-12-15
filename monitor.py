@@ -23,6 +23,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 from zoneinfo import ZoneInfo
 
@@ -346,14 +347,27 @@ def send_telegram(text):
         cur = f"{cur}{sep}{part}" if cur else part
     chunks.append(cur)
     for chunk in chunks:
-        r = requests.post(url, data={
-            "chat_id": TELEGRAM_CHAT_ID,
-            "text": chunk,
-            "disable_web_page_preview": "true",
-            "parse_mode": "HTML",
-        }, timeout=20)
-        if not r.ok:
-            print("Telegram error:", r.status_code, r.text)
+        # Retry network hiccups (e.g. "connection reset") so one dropped connection
+        # doesn't lose the message or crash the whole run.
+        for attempt in range(4):
+            try:
+                r = requests.post(url, data={
+                    "chat_id": TELEGRAM_CHAT_ID,
+                    "text": chunk,
+                    "disable_web_page_preview": "true",
+                    "parse_mode": "HTML",
+                }, timeout=20)
+            except requests.RequestException as ex:
+                print(f"Telegram send failed (try {attempt + 1}/4): {ex}")
+                time.sleep(5 * (attempt + 1))
+                continue
+            if r.status_code == 429 or r.status_code >= 500:
+                print(f"Telegram busy (try {attempt + 1}/4): {r.status_code}")
+                time.sleep(5 * (attempt + 1))
+                continue
+            if not r.ok:
+                print("Telegram error:", r.status_code, r.text)
+            break
 
 
 def format_alert(symbol, a, link=""):
@@ -1046,6 +1060,15 @@ def send_report(state, today, news):
 
 # ---------- main ----------
 
+def report_window(now):
+    """'YYYY-MM-DD-morning' from 8 AM to noon IST, '...-evening' from 7 PM to midnight, else None."""
+    if 8 <= now.hour < 12:
+        return f"{now.date()}-morning"
+    if now.hour >= 19:
+        return f"{now.date()}-evening"
+    return None
+
+
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "scan"
     today = dt.datetime.now(IST).date()
@@ -1082,10 +1105,25 @@ def main():
     elif mode == "summary":
         daily_summary(state, today)
     elif mode == "report":
+        # GitHub often runs scheduled jobs late or skips them, so the workflow tries
+        # several times in each window. Only the first run in a window sends the report;
+        # manual runs always send.
+        slot_key = None
+        if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+            slot_key = report_window(dt.datetime.now(IST))
+            sent = state.setdefault("sent_slots", {})
+            if slot_key is None or slot_key in sent:
+                print(f"Skipping: {'outside report windows' if slot_key is None else slot_key + ' already sent'}.")
+                return
         news = {}
         scan_news(state, today, news)
         scan_prices(state, today)
         send_report(state, today, news)
+        if slot_key:
+            sent = state.setdefault("sent_slots", {})
+            sent[slot_key] = dt.datetime.now(IST).strftime("%H:%M")
+            for k in sorted(sent)[:-6]:  # keep only the last few days
+                del sent[k]
     else:
         scan_news(state, today)
         scan_prices(state, today)

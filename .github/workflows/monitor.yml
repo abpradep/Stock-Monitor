@@ -2,9 +2,11 @@ name: stock-monitor
 
 on:
   schedule:
-    # 8 AM IST (02:30 UTC) and 7 PM IST (13:30 UTC), every day.
-    # Each run sends any new alerts, then the Claude report.
-    - cron: "30 2,13 * * *"
+    # Report at 8 AM and 7 PM IST every day. GitHub often starts scheduled runs late
+    # or drops them, so it tries every 20 minutes in each window; monitor.py sends
+    # only one report per window (8 AM - noon and 7 PM - midnight IST).
+    - cron: "10,30,50 2-4 * * *"   # 7:40 - 10:20 AM IST (runs before 8 AM are skipped)
+    - cron: "10,30,50 13-15 * * *" # 6:40 - 9:20 PM IST (runs before 7 PM are skipped)
   workflow_dispatch:
     inputs:
       mode:
@@ -23,6 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # A queued run can start from an older commit; get the latest state.json first.
+      - run: git pull --ff-only origin main || true
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
