@@ -119,26 +119,42 @@ def download_prices(period):
         if df is not None and len(df):
             frames[sym] = df
     missing = [s for s in WATCHLIST if s not in frames]
-    if missing:  # e.g. thinly traded NSE SME stocks that Yahoo has no data for
-        days = 370 if period == "1y" else 60
+    # Yahoo sometimes leaves out recent days for some stocks (e.g. 14 Dec 2026 was
+    # missing for Raymond on its lower-circuit day). A stock whose last candle is older
+    # than the newest candle among the other stocks gets its recent days from NSE.
+    latest = max((df.index[-1] for df in frames.values()), default=None)
+    stale = [s for s, df in frames.items() if latest is not None and df.index[-1] < latest]
+    if missing or stale:
         try:
             session = nse_session()
         except Exception as ex:
             print("NSE session failed, no price fallback:", ex)
             return frames
-        for sym in missing:
+        for sym in missing:  # e.g. thinly traded NSE SME stocks that Yahoo has no data for
             try:
-                df = nse_history(session, sym, days)
+                df = nse_history(session, sym, 370 if period == "1y" else 60)
             except Exception as ex:
                 print(f"NSE price history failed for {sym}: {ex}")
                 continue
             if df is not None:
                 frames[sym] = df
                 PRICES_FROM_NSE.add(sym)
+        for sym in stale:
+            try:
+                recent = nse_history(session, sym, 20)
+            except Exception as ex:
+                print(f"NSE gap fill failed for {sym}: {ex}")
+                continue
+            if recent is not None and len(recent):
+                y = frames[sym].copy()
+                y.index = pd.DatetimeIndex(y.index).tz_localize(None).normalize()
+                frames[sym] = y.combine_first(recent[["Open", "High", "Low", "Close", "Volume"]])
+                PRICES_GAP_FILLED.add(sym)
     return frames
 
 
 PRICES_FROM_NSE = set()  # stocks whose prices came from NSE this run (shown by "check")
+PRICES_GAP_FILLED = set()  # stocks whose missing recent days were filled from NSE
 
 
 def nse_session():
@@ -744,11 +760,67 @@ def get_price_moves(today):
         pct = (last["Close"] / prev["Close"] - 1) * 100
         avg_vol = df["Volume"].iloc[-21:-1].mean()
         vol_x = (last["Volume"] / avg_vol) if avg_vol else 0
-        moves.append({"symbol": sym, "close": float(last["Close"]), "pct": float(pct), "vol_x": float(vol_x)})
+        close, high, low = float(last["Close"]), float(last["High"]), float(last["Low"])
+        # Indian stocks have price bands of 2/5/10/20%. Closing at the day's low (high)
+        # after a fall (rise) of about a band's size means it was locked in a circuit.
+        band = next((b for b in (2, 5, 10, 20) if abs(abs(pct) - b) <= 0.35), None)
+        circuit = None
+        if band and pct < 0 and close <= low * 1.001:
+            circuit = f"Lower circuit ({band}%)"
+        elif band and pct > 0 and close >= high * 0.999:
+            circuit = f"Upper circuit ({band}%)"
+        moves.append({"symbol": sym, "close": close, "pct": float(pct), "vol_x": float(vol_x),
+                      "circuit": circuit,
+                      "recent_closes": {f"{d:%d %b}": round(float(c), 2)
+                                        for d, c in df["Close"].tail(6).items()}})
     return moves
 
 
-def scan_prices(state, today):
+MOVE_PROMPT = """You are a stock monitoring analyst for Indian equities.
+{name} (NSE: {symbol}) moved {pct:+.1f}% today to Rs {close:,.2f}{circuit}, on {vol_x:.1f}x its
+20-day average volume. Recent closes: {closes}.
+
+News headlines and exchange filings about the company from the last day:
+{items}
+
+Explain the most likely reason for this move, using only the headlines and filings above.
+Name the specific news or filing if one explains it. If none clearly does, say that no news
+or filing explains it, and mention the usual causes to check (block/bulk deal, promoter
+pledge or sale, results date, sector news) without claiming any of them happened."""
+
+MOVE_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "reason": {"type": "string", "description": "2-3 sentences: why it likely moved."},
+        "explained_by_news": {"type": "boolean"},
+        "watch": {"type": "string", "description": "The one concrete thing to check next."},
+        "confidence": {"type": "string", "enum": ["High", "Medium", "Low"]},
+    },
+    "required": ["reason", "explained_by_news", "watch", "confidence"],
+    "additionalProperties": False,
+}
+
+
+def explain_move(symbol, m, headlines):
+    """Claude's reading of why a stock moved sharply, from the day's news and filings."""
+    items = "\n".join(f"- {h['title']}" for h in headlines[:15]) or "(none found)"
+    resp = claude_client().messages.create(
+        model=CLAUDE_MODEL,
+        max_tokens=2000,
+        output_config={"effort": "low", "format": {"type": "json_schema", "schema": MOVE_SCHEMA}},
+        messages=[{"role": "user", "content": MOVE_PROMPT.format(
+            name=WATCHLIST[symbol][0], symbol=symbol, pct=m["pct"], close=m["close"],
+            circuit=f" ({m['circuit'].lower()})" if m.get("circuit") else "",
+            vol_x=m["vol_x"], closes=m["recent_closes"], items=items)}],
+    )
+    if resp.stop_reason != "end_turn":
+        raise RuntimeError(f"stopped early: {resp.stop_reason}")
+    return json.loads(next(b.text for b in resp.content if b.type == "text"))
+
+
+def scan_prices(state, today, news=None):
+    """Alert on big price moves and volume spikes. `news` is symbol -> today's headlines
+    and filings (from scan_news); if not given, headlines are fetched for moving stocks."""
     if today.weekday() >= 5:
         return
     try:
@@ -761,15 +833,26 @@ def scan_prices(state, today):
         sym, pct, vol_x = m["symbol"], m["pct"], m["vol_x"]
         if abs(pct) >= PRICE_MOVE_PCT and f"{sym}:price" not in done:
             done.append(f"{sym}:price")
+            label = f"{'🔻' if pct < 0 else '🔺'} {m['circuit']}: " if m.get("circuit") else ""
             a = {
-                "event": f"Price {pct:+.1f}% today at ₹{m['close']:,.2f} (volume {vol_x:.1f}x 20-day avg)",
+                "event": f"{label}Price {pct:+.1f}% today at ₹{m['close']:,.2f} (volume {vol_x:.1f}x 20-day avg)",
                 "impact": "Bullish (price action)" if pct > 0 else "Bearish (price action)",
                 "reason": "Large one-day move. Check whether news or a filing explains it; "
                           "moves without news can reverse.",
                 "action": "Exchange filings, news, and whether the move holds at close.",
                 "confidence": "Medium",
-                "importance": 7 if abs(pct) >= 8 else 6,
+                "importance": 8 if m.get("circuit") else 7 if abs(pct) >= 8 else 6,
             }
+            if ANTHROPIC_API_KEY:  # ask Claude why it moved, from the day's news and filings
+                try:
+                    if news is not None and sym in news:
+                        headlines = news[sym]
+                    else:
+                        headlines = fetch_news(WATCHLIST[sym][0])
+                    x = explain_move(sym, m, headlines)
+                    a.update(reason=x["reason"], action=x["watch"], confidence=x["confidence"])
+                except Exception as ex:
+                    print(f"Claude move explanation failed for {sym}: {ex}")
             send_telegram(format_alert(sym, a))
             record_event(state, today, sym, a)
         elif vol_x >= VOLUME_SPIKE_X and f"{sym}:volume" not in done:
@@ -1100,6 +1183,7 @@ def main():
         state["price_status"] = {"checked": dt.datetime.now(IST).strftime("%Y-%m-%d %H:%M"),
                                  "found": len(snap), "missing": sorted(set(WATCHLIST) - set(snap)),
                                  "from_nse": sorted(PRICES_FROM_NSE),
+                                 "gap_filled_from_nse": sorted(PRICES_GAP_FILLED),
                                  **{s: snap[s]["close"] for s in YAHOO_TICKERS if s in snap}}
         print(state["price_status"], state["filing_sources"])
         # Last 4 daily closes per stock, to check what the price data actually shows.
@@ -1121,7 +1205,7 @@ def main():
                 return
         news = {}
         scan_news(state, today, news)
-        scan_prices(state, today)
+        scan_prices(state, today, news)
         send_report(state, today, news)
         if slot_key:
             sent = state.setdefault("sent_slots", {})
