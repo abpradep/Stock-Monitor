@@ -1226,12 +1226,12 @@ def main():
     elif mode == "summary":
         daily_summary(state, today)
     elif mode == "report":
-        # GitHub often runs scheduled jobs late or skips them, so the workflow tries
-        # several times in each window. Only the first run in a window sends the report;
-        # manual runs always send.
-        slot_key = None
+        # The report is started at 8 AM / 7 PM by an outside timer (cron-job.org), with
+        # GitHub's own schedule as a backup that tries several times in each window.
+        # Scheduled runs send only if no report went out in this window yet; started
+        # runs always send, and mark the window as done so the backup doesn't repeat it.
+        slot_key = report_window(dt.datetime.now(IST))
         if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
-            slot_key = report_window(dt.datetime.now(IST))
             sent = state.setdefault("sent_slots", {})
             if slot_key is None or slot_key in sent:
                 print(f"Skipping: {'outside report windows' if slot_key is None else slot_key + ' already sent'}.")
