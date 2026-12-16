@@ -2,11 +2,12 @@ name: stock-monitor
 
 on:
   schedule:
-    # Report at 8 AM and 7 PM IST every day. GitHub often starts scheduled runs late
-    # or drops them, so it tries every 20 minutes in each window; monitor.py sends
-    # only one report per window (8 AM - noon and 7 PM - midnight IST).
+    # Reports are started at 8 AM and 6 PM IST by cron-job.org. This schedule is a
+    # backup: GitHub often starts scheduled runs late or drops them, so it tries every
+    # 20 minutes; monitor.py sends only one report per window (8 AM - noon, 6 PM - midnight IST).
     - cron: "10,30,50 2-4 * * *"   # 7:40 - 10:20 AM IST (runs before 8 AM are skipped)
-    - cron: "10,30,50 13-15 * * *" # 6:40 - 9:20 PM IST (runs before 7 PM are skipped)
+    - cron: "50 12 * * *"          # 6:20 PM IST
+    - cron: "10,30,50 13-15 * * *" # 6:40 - 9:20 PM IST
   workflow_dispatch:
     inputs:
       mode:

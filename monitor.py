@@ -1177,10 +1177,10 @@ def send_report(state, today, news):
 # ---------- main ----------
 
 def report_window(now):
-    """'YYYY-MM-DD-morning' from 8 AM to noon IST, '...-evening' from 7 PM to midnight, else None."""
+    """'YYYY-MM-DD-morning' from 8 AM to noon IST, '...-evening' from 6 PM to midnight, else None."""
     if 8 <= now.hour < 12:
         return f"{now.date()}-morning"
-    if now.hour >= 19:
+    if now.hour >= 18:
         return f"{now.date()}-evening"
     return None
 
@@ -1226,7 +1226,7 @@ def main():
     elif mode == "summary":
         daily_summary(state, today)
     elif mode == "report":
-        # The report is started at 8 AM / 7 PM by an outside timer (cron-job.org), with
+        # The report is started at 8 AM / 6 PM by an outside timer (cron-job.org), with
         # GitHub's own schedule as a backup that tries several times in each window.
         # Scheduled runs send only if no report went out in this window yet; started
         # runs always send, and mark the window as done so the backup doesn't repeat it.
