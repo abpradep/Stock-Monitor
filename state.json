@@ -560,7 +560,10 @@
   "614618eda4a3ea7c": "2026-12-16",
   "6525939ae545d888": "2026-12-16",
   "f4d87254a88c7cf3": "2026-12-16",
-  "aed2566430efaaf2": "2026-12-16"
+  "aed2566430efaaf2": "2026-12-16",
+  "62c9cfab867bd4b1": "2026-12-16",
+  "218c7a4b9108e253": "2026-12-16",
+  "ee11c92d5ff4da6c": "2026-12-16"
  },
  "price_alerted": {
   "2026-12-09": [
@@ -587,7 +590,9 @@
   "2026-12-16": [
    "SOLARA:price",
    "BAJAJHCARE:price",
-   "KARBON:price"
+   "KARBON:price",
+   "SOLARA:volume",
+   "BAJAJHCARE:volume"
   ]
  },
  "events": {
@@ -778,6 +783,20 @@
     "impact": "Bullish (price action)",
     "importance": 6,
     "time": "11:37"
+   },
+   {
+    "symbol": "SOLARA",
+    "event": "Unusual volume: 5.9x 20-day avg (price +5.2%)",
+    "impact": "Neutral",
+    "importance": 5,
+    "time": "11:45"
+   },
+   {
+    "symbol": "BAJAJHCARE",
+    "event": "Unusual volume: 14.6x 20-day avg (price +9.2%)",
+    "impact": "Neutral",
+    "importance": 5,
+    "time": "11:45"
    }
   ]
  },
@@ -870,9 +889,9 @@
   "d491585c2d3b323f": "2026-12-16",
   "63be18d2512dcfff": "2026-12-16"
  },
- "last_report": "2026-12-16T11:37",
+ "last_report": "2026-12-16T11:45",
  "filing_sources": {
-  "checked": "2026-12-16 11:36",
+  "checked": "2026-12-16 11:44",
   "NSE": "ok: 7 filings for 4 stocks",
   "BSE": "failed: BSE refused the request (HTTP 403)"
  },
@@ -949,6 +968,6 @@
   "KARBON": 90.8
  },
  "sent_slots": {
-  "2026-12-16-morning": "11:38"
+  "2026-12-16-morning": "11:45"
  }
 }
