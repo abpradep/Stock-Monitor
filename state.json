@@ -563,7 +563,77 @@
   "aed2566430efaaf2": "2026-12-16",
   "62c9cfab867bd4b1": "2026-12-16",
   "218c7a4b9108e253": "2026-12-16",
-  "ee11c92d5ff4da6c": "2026-12-16"
+  "ee11c92d5ff4da6c": "2026-12-16",
+  "f8f20cd63b250563": "2026-12-16",
+  "76ce3bc6cfb8d8a7": "2026-12-16",
+  "f8a562ddca2e2181": "2026-12-16",
+  "2d40f2733a13d762": "2026-12-16",
+  "e1a44de4a4044e3c": "2026-12-16",
+  "cae7b207bdc9687b": "2026-12-16",
+  "1be275e4a3f5e4a0": "2026-12-16",
+  "68c91229ef05304e": "2026-12-16",
+  "b0a37c7a583c35e9": "2026-12-16",
+  "7c9889f3ef8a1cd1": "2026-12-16",
+  "ec7d763252f56c3c": "2026-12-16",
+  "60da3738cb45eb56": "2026-12-16",
+  "c82b7c7f8865a860": "2026-12-16",
+  "976ca19e6e051a46": "2026-12-16",
+  "19c9ec29faeb7b72": "2026-12-16",
+  "aeafe0a065961488": "2026-12-16",
+  "349256282e533082": "2026-12-16",
+  "03378a42b981f981": "2026-12-16",
+  "799b4779974d81f5": "2026-12-16",
+  "70b4dd4695871ecd": "2026-12-16",
+  "d0c6cabebe89ca38": "2026-12-16",
+  "bdf3e6a2652c0685": "2026-12-16",
+  "7d6c02fd64f64c08": "2026-12-16",
+  "dbbea93f625db5d6": "2026-12-16",
+  "d072c5fa640ea831": "2026-12-16",
+  "18ccc7dff4dea286": "2026-12-16",
+  "d63508a1d688359b": "2026-12-16",
+  "e19303ee3b15c099": "2026-12-16",
+  "70d1e45257197c2d": "2026-12-16",
+  "de3ed6b4bc291622": "2026-12-16",
+  "ffb462616109dedd": "2026-12-16",
+  "14e0d707a7d041bb": "2026-12-16",
+  "adaac251de87d865": "2026-12-16",
+  "71b76bcd603a8bf6": "2026-12-16",
+  "92e65066bbde8211": "2026-12-16",
+  "21e362296ef409cb": "2026-12-16",
+  "a32415d2a02b4085": "2026-12-16",
+  "8048152e43f061cb": "2026-12-16",
+  "6fc31a9a19a4beb6": "2026-12-16",
+  "b8d634b009b6a3fb": "2026-12-16",
+  "a827df678c573f31": "2026-12-16",
+  "4bfaeed5bb62e59a": "2026-12-16",
+  "995af28f08be3eb5": "2026-12-16",
+  "a7ec61a58a0febc7": "2026-12-16",
+  "09d3d2c0ce910fb4": "2026-12-16",
+  "6d8d4c4f55fd3a81": "2026-12-16",
+  "c53643e290121667": "2026-12-16",
+  "45c7b6e391883d06": "2026-12-16",
+  "605f4eb70260b706": "2026-12-16",
+  "080c52a4cd66bd7e": "2026-12-16",
+  "cf1d8efa2c259086": "2026-12-16",
+  "fa3022c16f0c6fe3": "2026-12-16",
+  "c86e64f4ea43c1fd": "2026-12-16",
+  "6f9597c3422fb8db": "2026-12-16",
+  "7c53dbd399abe9c9": "2026-12-16",
+  "081c58af7270d799": "2026-12-16",
+  "8ec48c4533a582d4": "2026-12-16",
+  "c0ec9d8798f29301": "2026-12-16",
+  "850d1f2cd3b0e25b": "2026-12-16",
+  "0887b52409c6ebfb": "2026-12-16",
+  "78f01ac633dfd2b8": "2026-12-16",
+  "d509320da63db6f4": "2026-12-16",
+  "abf50a41c217f87a": "2026-12-16",
+  "c16016f034c0f1d8": "2026-12-16",
+  "d6956eed6b4b7ae5": "2026-12-16",
+  "24949b2632bc8881": "2026-12-16",
+  "75c25c4e92dd4707": "2026-12-16",
+  "13f807b2a6fca367": "2026-12-16",
+  "2e64a3ce69fe9c41": "2026-12-16",
+  "49e3c3a1a7ffbfe4": "2026-12-16"
  },
  "price_alerted": {
   "2026-12-09": [
@@ -592,7 +662,11 @@
    "BAJAJHCARE:price",
    "KARBON:price",
    "SOLARA:volume",
-   "BAJAJHCARE:volume"
+   "BAJAJHCARE:volume",
+   "LAURUSLABS:price",
+   "SYNGENE:price",
+   "RAYMOND:price",
+   "ARMANFIN:price"
   ]
  },
  "events": {
@@ -797,6 +871,48 @@
     "impact": "Neutral",
     "importance": 5,
     "time": "11:45"
+   },
+   {
+    "symbol": "BAJAJHCARE",
+    "event": "Vijay Kedia (well-known investor) acquired a roughly 3% stake in Bajaj Healthcare via bulk deal, with the stock surging about 13% and up 30% over one week",
+    "impact": "Bullish",
+    "importance": 6,
+    "time": "18:00"
+   },
+   {
+    "symbol": "JUBLPHARMA",
+    "event": "Jubilant Pharmova unit's JBI-802 received FDA Fast Track designation and presented ASH (American Society of Hematology) data",
+    "impact": "Bullish",
+    "importance": 6,
+    "time": "18:01"
+   },
+   {
+    "symbol": "LAURUSLABS",
+    "event": "Price -5.8% today at \u20b92,662.00 (volume 1.3x 20-day avg)",
+    "impact": "Bearish (price action)",
+    "importance": 6,
+    "time": "18:01"
+   },
+   {
+    "symbol": "SYNGENE",
+    "event": "Price -8.1% today at \u20b9416.90 (volume 3.8x 20-day avg)",
+    "impact": "Bearish (price action)",
+    "importance": 7,
+    "time": "18:01"
+   },
+   {
+    "symbol": "RAYMOND",
+    "event": "\ud83d\udd3b Lower circuit (5%): Price -5.0% today at \u20b91,087.30 (volume 0.8x 20-day avg)",
+    "impact": "Bearish (price action)",
+    "importance": 8,
+    "time": "18:01"
+   },
+   {
+    "symbol": "ARMANFIN",
+    "event": "Price -5.5% today at \u20b91,500.00 (volume 2.8x 20-day avg)",
+    "impact": "Bearish (price action)",
+    "importance": 6,
+    "time": "18:01"
    }
   ]
  },
@@ -887,12 +1003,18 @@
   "756233aa37724490": "2026-12-16",
   "5c93d8d125460960": "2026-12-16",
   "d491585c2d3b323f": "2026-12-16",
-  "63be18d2512dcfff": "2026-12-16"
+  "63be18d2512dcfff": "2026-12-16",
+  "349256282e533082": "2026-12-16",
+  "d63508a1d688359b": "2026-12-16",
+  "e19303ee3b15c099": "2026-12-16",
+  "21e362296ef409cb": "2026-12-16",
+  "6d8d4c4f55fd3a81": "2026-12-16",
+  "c53643e290121667": "2026-12-16"
  },
- "last_report": "2026-12-16T11:45",
+ "last_report": "2026-12-16T18:01",
  "filing_sources": {
-  "checked": "2026-12-16 11:44",
-  "NSE": "ok: 7 filings for 4 stocks",
+  "checked": "2026-12-16 18:00",
+  "NSE": "ok: 10 filings for 6 stocks",
   "BSE": "failed: BSE refused the request (HTTP 403)"
  },
  "known_symbols": [
@@ -968,6 +1090,7 @@
   "KARBON": 90.8
  },
  "sent_slots": {
-  "2026-12-16-morning": "11:45"
+  "2026-12-16-morning": "11:45",
+  "2026-12-16-evening": "18:01"
  }
 }
