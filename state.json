@@ -635,7 +635,48 @@
   "fab2593a78384274": "2026-12-18",
   "04a4076bcafac5da": "2026-12-18",
   "2cb843afc88d73a0": "2026-12-18",
-  "3f3fdc351db89d46": "2026-12-18"
+  "3f3fdc351db89d46": "2026-12-18",
+  "c7117d348a012844": "2026-12-18",
+  "3ec4d20e8ce508f4": "2026-12-18",
+  "c5d8edd5fe8566cf": "2026-12-18",
+  "36769c396c288932": "2026-12-18",
+  "1f26584b8c50b0a1": "2026-12-18",
+  "aff0a7c3892e61a7": "2026-12-18",
+  "23844b0e1c406efa": "2026-12-18",
+  "507fa6e02f6f9fb3": "2026-12-18",
+  "1011c1008e4aaa2f": "2026-12-18",
+  "9adcc6e798919c09": "2026-12-18",
+  "f03bf257f4f3d56d": "2026-12-18",
+  "819a10f3e35e092a": "2026-12-18",
+  "6fbf014d6d639c6f": "2026-12-18",
+  "d2acb70abe1d5ed3": "2026-12-18",
+  "b1d4df07b64b97b5": "2026-12-18",
+  "6c150e66f58d42a4": "2026-12-18",
+  "6c9251b6edde80b9": "2026-12-18",
+  "f5bd3bfa0fb08c96": "2026-12-18",
+  "29b610afd7af1070": "2026-12-18",
+  "12775ba7531b37ee": "2026-12-18",
+  "67194011067a43cf": "2026-12-18",
+  "a4338b47c1185688": "2026-12-18",
+  "7deeabb168e78bf8": "2026-12-18",
+  "0fae79e4df3ac77b": "2026-12-18",
+  "dfcbce31d881cf12": "2026-12-18",
+  "d1e77ec64daf5c93": "2026-12-18",
+  "4366e27ab5a762e0": "2026-12-18",
+  "cad1b370822992d1": "2026-12-18",
+  "82f2fa59b849ecd6": "2026-12-18",
+  "8eeb30d206786af9": "2026-12-18",
+  "e1b8807d06b4fde1": "2026-12-18",
+  "3b2bdd917694fca3": "2026-12-18",
+  "175cba9315e4e9a3": "2026-12-18",
+  "00ce8e785e2f848e": "2026-12-18",
+  "41400ec716f39115": "2026-12-18",
+  "cd3c1a303e8c5146": "2026-12-18",
+  "733252daff4f3779": "2026-12-18",
+  "15e62fb806bc1e74": "2026-12-18",
+  "65b0839f40f8e378": "2026-12-18",
+  "f4b5b712e2ea3d67": "2026-12-18",
+  "d16729641472c19d": "2026-12-18"
  },
  "price_alerted": {
   "2026-12-14": [
@@ -666,7 +707,12 @@
    "JMFINANCIL:volume",
    "JAYBEE:price"
   ],
-  "2026-12-18": []
+  "2026-12-18": [
+   "SOLARA:volume",
+   "ALLETEC:price",
+   "NATCOPHARM:price",
+   "KARBON:price"
+  ]
  },
  "events": {
   "2026-12-12": [
@@ -904,6 +950,43 @@
     "importance": 6,
     "time": "18:01"
    }
+  ],
+  "2026-12-18": [
+   {
+    "symbol": "BAJAJHCARE",
+    "event": "Management guidance of 10-15% FY27 revenue growth driven by API segment strength",
+    "impact": "Bullish",
+    "importance": 6,
+    "time": "18:00"
+   },
+   {
+    "symbol": "SOLARA",
+    "event": "Unusual volume: 3.2x 20-day avg (price +4.6%)",
+    "impact": "Neutral",
+    "importance": 5,
+    "time": "18:01"
+   },
+   {
+    "symbol": "ALLETEC",
+    "event": "Price -5.6% today at \u20b9105.25 (volume 2.0x 20-day avg)",
+    "impact": "Bearish (price action)",
+    "importance": 6,
+    "time": "18:01"
+   },
+   {
+    "symbol": "NATCOPHARM",
+    "event": "Price +5.6% today at \u20b9881.65 (volume 8.5x 20-day avg)",
+    "impact": "Bullish (price action)",
+    "importance": 6,
+    "time": "18:01"
+   },
+   {
+    "symbol": "KARBON",
+    "event": "Price -5.9% today at \u20b989.80 (volume 1.7x 20-day avg)",
+    "impact": "Bearish (price action)",
+    "importance": 6,
+    "time": "18:01"
+   }
   ]
  },
  "bse_codes": {},
@@ -997,12 +1080,20 @@
   "a252e76403d49bb6": "2026-12-18",
   "33e404ab1dbd130d": "2026-12-18",
   "c770be756372d6eb": "2026-12-18",
-  "4fc9ac23d963fa59": "2026-12-18"
+  "4fc9ac23d963fa59": "2026-12-18",
+  "f03bf257f4f3d56d": "2026-12-18",
+  "819a10f3e35e092a": "2026-12-18",
+  "6fbf014d6d639c6f": "2026-12-18",
+  "7deeabb168e78bf8": "2026-12-18",
+  "0fae79e4df3ac77b": "2026-12-18",
+  "dfcbce31d881cf12": "2026-12-18",
+  "82f2fa59b849ecd6": "2026-12-18",
+  "41400ec716f39115": "2026-12-18"
  },
- "last_report": "2026-12-18T08:01",
+ "last_report": "2026-12-18T18:01",
  "filing_sources": {
-  "checked": "2026-12-18 08:00",
-  "NSE": "ok: 5 filings for 5 stocks",
+  "checked": "2026-12-18 18:00",
+  "NSE": "ok: 7 filings for 6 stocks",
   "BSE": "failed: BSE refused the request (HTTP 403)"
  },
  "known_symbols": [
@@ -1082,6 +1173,7 @@
   "2026-12-16-evening": "18:01",
   "2026-12-17-morning": "08:01",
   "2026-12-17-evening": "18:01",
-  "2026-12-18-morning": "08:01"
+  "2026-12-18-morning": "08:01",
+  "2026-12-18-evening": "18:01"
  }
 }
