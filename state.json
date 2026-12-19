@@ -1090,10 +1090,10 @@
   "82f2fa59b849ecd6": "2026-12-18",
   "41400ec716f39115": "2026-12-18"
  },
- "last_report": "2026-12-18T18:01",
+ "last_report": "2026-12-19T08:05",
  "filing_sources": {
-  "checked": "2026-12-18 18:00",
-  "NSE": "ok: 7 filings for 6 stocks",
+  "checked": "2026-12-19 08:01",
+  "NSE": "failed: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/corporate-announcements?index=equities&from_date=18-12-2026&to_date=19-12-2026",
   "BSE": "failed: BSE refused the request (HTTP 403)"
  },
  "known_symbols": [
@@ -1170,10 +1170,10 @@
  },
  "sent_slots": {
   "2026-12-16-morning": "11:45",
-  "2026-12-16-evening": "18:01",
   "2026-12-17-morning": "08:01",
   "2026-12-17-evening": "18:01",
   "2026-12-18-morning": "08:01",
-  "2026-12-18-evening": "18:01"
+  "2026-12-18-evening": "18:01",
+  "2026-12-19-morning": "08:05"
  }
 }
