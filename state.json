@@ -693,7 +693,12 @@
   "1568f7e8d3fef171": "2026-12-21",
   "71ccbd254c117d7a": "2026-12-21",
   "a3eeb5fc05ca4841": "2026-12-21",
-  "da6be0244992234b": "2026-12-21"
+  "da6be0244992234b": "2026-12-21",
+  "c59cf5f0425afc49": "2026-12-21",
+  "1facaf0b03557092": "2026-12-21",
+  "d3203a3591c2f040": "2026-12-21",
+  "442c94bc89a5cc2d": "2026-12-21",
+  "e9fbad931d0822c8": "2026-12-21"
  },
  "price_alerted": {
   "2026-12-14": [
@@ -730,7 +735,9 @@
    "NATCOPHARM:price",
    "KARBON:price"
   ],
-  "2026-12-21": []
+  "2026-12-21": [
+   "GREAVESCOT:price"
+  ]
  },
  "events": {
   "2026-12-14": [
@@ -988,6 +995,13 @@
     "impact": "Bullish",
     "importance": 8,
     "time": "08:01"
+   },
+   {
+    "symbol": "GREAVESCOT",
+    "event": "Price -6.6% today at \u20b9354.20 (volume 0.3x 20-day avg)",
+    "impact": "Bearish (price action)",
+    "importance": 6,
+    "time": "18:05"
    }
   ]
  },
@@ -1075,12 +1089,16 @@
   "f8abeed1dbebb56b": "2026-12-20",
   "e2015fd3f9dbcc43": "2026-12-20",
   "03d1df0c7614b0bf": "2026-12-21",
-  "71ccbd254c117d7a": "2026-12-21"
+  "71ccbd254c117d7a": "2026-12-21",
+  "c59cf5f0425afc49": "2026-12-21",
+  "d3203a3591c2f040": "2026-12-21",
+  "442c94bc89a5cc2d": "2026-12-21",
+  "e9fbad931d0822c8": "2026-12-21"
  },
- "last_report": "2026-12-21T08:01",
+ "last_report": "2026-12-21T18:05",
  "filing_sources": {
-  "checked": "2026-12-21 08:01",
-  "NSE": "failed: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/corporate-announcements?index=equities&from_date=20-12-2026&to_date=21-12-2026",
+  "checked": "2026-12-21 18:00",
+  "NSE": "ok: 5 filings for 5 stocks",
   "BSE": "failed: BSE refused the request (HTTP 403)"
  },
  "known_symbols": [
@@ -1156,11 +1174,11 @@
   "KARBON": 90.8
  },
  "sent_slots": {
-  "2026-12-18-morning": "08:01",
   "2026-12-19-morning": "08:05",
   "2026-12-19-evening": "18:01",
   "2026-12-20-morning": "08:01",
   "2026-12-20-evening": "18:01",
-  "2026-12-21-morning": "08:01"
+  "2026-12-21-morning": "08:01",
+  "2026-12-21-evening": "18:05"
  }
 }
