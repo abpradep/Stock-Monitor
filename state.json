@@ -1,44 +1,5 @@
 {
  "seen": {
-  "16006cd22384093d": "2026-12-13",
-  "c03283b28c8e6f8b": "2026-12-13",
-  "6d2d9beebc599d20": "2026-12-13",
-  "f54bf3bbe27ad3cd": "2026-12-13",
-  "6f14453bdfcbe157": "2026-12-13",
-  "a5daf7fe837e0e97": "2026-12-13",
-  "29a92cb9662d52c2": "2026-12-13",
-  "c6d80fc282188a4f": "2026-12-13",
-  "54a9c0ac318ba23c": "2026-12-13",
-  "04acd7d9517bb9c8": "2026-12-13",
-  "92828d577358f34a": "2026-12-13",
-  "0ba38c5d79bf8939": "2026-12-13",
-  "b2c3e8dc086a4c56": "2026-12-13",
-  "7f3f200520b586c7": "2026-12-13",
-  "cc6197f11937f023": "2026-12-13",
-  "dbb796e51ffa54e2": "2026-12-13",
-  "f058f99039ba9d0b": "2026-12-13",
-  "e856db0e0a7fe202": "2026-12-13",
-  "d4069cb120f7bde2": "2026-12-13",
-  "c8c236f670910df8": "2026-12-13",
-  "88c290e9f4123041": "2026-12-13",
-  "bfe1287416725fbb": "2026-12-13",
-  "33598bdd5357d2e2": "2026-12-13",
-  "a8d32b9025d72625": "2026-12-13",
-  "1886cca339fe03cc": "2026-12-13",
-  "f539f2743fbd6a1e": "2026-12-13",
-  "63843f99ba874ea2": "2026-12-13",
-  "1faa54bfdf1324e6": "2026-12-13",
-  "4c5938ef3fa2c0b5": "2026-12-13",
-  "6193b84f4e59acbd": "2026-12-13",
-  "f8363671dda132d2": "2026-12-13",
-  "55739a272585ab02": "2026-12-13",
-  "e914135d23a24a75": "2026-12-13",
-  "ae526ea45226ce3f": "2026-12-13",
-  "46478627abebc360": "2026-12-13",
-  "4507660f943db798": "2026-12-13",
-  "5f4b76a059066866": "2026-12-13",
-  "9dba81280297de45": "2026-12-13",
-  "872dab68fdf8b439": "2026-12-13",
   "56e01995a10adb57": "2026-12-14",
   "ee881660241a70f1": "2026-12-14",
   "c10ca48629a8a946": "2026-12-14",
@@ -714,7 +675,25 @@
   "6e8aecf7f596497c": "2026-12-20",
   "5e0dea39b3eec18b": "2026-12-20",
   "415fa23c326e2483": "2026-12-20",
-  "cc04b042a65b37de": "2026-12-20"
+  "cc04b042a65b37de": "2026-12-20",
+  "852bb4c4ddbdccb2": "2026-12-21",
+  "03d1df0c7614b0bf": "2026-12-21",
+  "05c1b31638d83bbb": "2026-12-21",
+  "0a1b9323c38e002b": "2026-12-21",
+  "01caf9a166c7fe8b": "2026-12-21",
+  "e35e00014f380d4b": "2026-12-21",
+  "bee1bc91af91f107": "2026-12-21",
+  "97bc530563528740": "2026-12-21",
+  "4cd4360c46d626ce": "2026-12-21",
+  "ffc9a3c4a8d76c4c": "2026-12-21",
+  "9f68d9280fdc1bfd": "2026-12-21",
+  "6111935789f30697": "2026-12-21",
+  "179c086e86e2644b": "2026-12-21",
+  "ee25e5f22be885f0": "2026-12-21",
+  "1568f7e8d3fef171": "2026-12-21",
+  "71ccbd254c117d7a": "2026-12-21",
+  "a3eeb5fc05ca4841": "2026-12-21",
+  "da6be0244992234b": "2026-12-21"
  },
  "price_alerted": {
   "2026-12-14": [
@@ -750,18 +729,10 @@
    "ALLETEC:price",
    "NATCOPHARM:price",
    "KARBON:price"
-  ]
+  ],
+  "2026-12-21": []
  },
  "events": {
-  "2026-12-13": [
-   {
-    "symbol": "CARBORUNIV",
-    "event": "CUMI plans a $141m silicon carbide wafer manufacturing plant, with its MD saying SiC wafers are a starting point for more opportunities in the value chain",
-    "impact": "Bullish",
-    "importance": 7,
-    "time": "21:47"
-   }
-  ],
   "2026-12-14": [
    {
     "symbol": "CARBORUNIV",
@@ -1002,15 +973,27 @@
     "importance": 6,
     "time": "18:01"
    }
+  ],
+  "2026-12-21": [
+   {
+    "symbol": "PRAJIND",
+    "event": "Q1FY27 results: revenue up 11.8% YoY to \u20b97,158 crore with order intake reaching \u20b910,000 crore",
+    "impact": "Bullish",
+    "importance": 7,
+    "time": "08:01"
+   },
+   {
+    "symbol": "SONACOMS",
+    "event": "Q1 earnings: revenue up 54% to \u20b91,310 crore, plus unveiling of a new Robotics vertical",
+    "impact": "Bullish",
+    "importance": 8,
+    "time": "08:01"
+   }
   ]
  },
  "bse_codes": {},
  "filings_primed": true,
  "reported_news": {
-  "54a9c0ac318ba23c": "2026-12-13",
-  "92828d577358f34a": "2026-12-13",
-  "33598bdd5357d2e2": "2026-12-13",
-  "f539f2743fbd6a1e": "2026-12-13",
   "e415ee89225d4766": "2026-12-14",
   "8451c8bda936f96a": "2026-12-14",
   "fa017060ec8c650f": "2026-12-14",
@@ -1090,12 +1073,14 @@
   "fd6231aa7d13aafc": "2026-12-19",
   "1f065d7362216839": "2026-12-19",
   "f8abeed1dbebb56b": "2026-12-20",
-  "e2015fd3f9dbcc43": "2026-12-20"
+  "e2015fd3f9dbcc43": "2026-12-20",
+  "03d1df0c7614b0bf": "2026-12-21",
+  "71ccbd254c117d7a": "2026-12-21"
  },
- "last_report": "2026-12-20T18:01",
+ "last_report": "2026-12-21T08:01",
  "filing_sources": {
-  "checked": "2026-12-20 18:00",
-  "NSE": "ok: 1 filings for 1 stocks",
+  "checked": "2026-12-21 08:01",
+  "NSE": "failed: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/corporate-announcements?index=equities&from_date=20-12-2026&to_date=21-12-2026",
   "BSE": "failed: BSE refused the request (HTTP 403)"
  },
  "known_symbols": [
@@ -1172,10 +1157,10 @@
  },
  "sent_slots": {
   "2026-12-18-morning": "08:01",
-  "2026-12-18-evening": "18:01",
   "2026-12-19-morning": "08:05",
   "2026-12-19-evening": "18:01",
   "2026-12-20-morning": "08:01",
-  "2026-12-20-evening": "18:01"
+  "2026-12-20-evening": "18:01",
+  "2026-12-21-morning": "08:01"
  }
 }
