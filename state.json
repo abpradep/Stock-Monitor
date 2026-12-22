@@ -705,7 +705,71 @@
   "511baa4c3e732d44": "2026-12-22",
   "11b4ae5d69a71130": "2026-12-22",
   "fc8cbcdbe895494d": "2026-12-22",
-  "7b4e1bd925667f12": "2026-12-22"
+  "7b4e1bd925667f12": "2026-12-22",
+  "5c85d4fedcfff609": "2026-12-22",
+  "a07808bcfbadc25b": "2026-12-22",
+  "a80a40fa66571d0e": "2026-12-22",
+  "e445cc06bded3359": "2026-12-22",
+  "0416da5dbfeb1bb8": "2026-12-22",
+  "6c1ae748ffff1096": "2026-12-22",
+  "97f2340771924480": "2026-12-22",
+  "145636942750beba": "2026-12-22",
+  "11fa24a813b4e896": "2026-12-22",
+  "ec55acbe85deeb1f": "2026-12-22",
+  "aca739979cba8ea9": "2026-12-22",
+  "9085ee354e5a0210": "2026-12-22",
+  "1a3e0895d458340e": "2026-12-22",
+  "dc48fc9eb456ab94": "2026-12-22",
+  "f96761237f70206e": "2026-12-22",
+  "dfdc79b858eb08d3": "2026-12-22",
+  "72d5de7c232a1f7c": "2026-12-22",
+  "6642e31ae0126971": "2026-12-22",
+  "62ca5b1ef094e964": "2026-12-22",
+  "3af98f50a247c759": "2026-12-22",
+  "a412c6d07e48131a": "2026-12-22",
+  "75d610765a13d903": "2026-12-22",
+  "13d4a344b5e9b845": "2026-12-22",
+  "d735cdc161a5e219": "2026-12-22",
+  "4a7964c6fc17a4a0": "2026-12-22",
+  "e6f9c18ce1da84b8": "2026-12-22",
+  "f5cf8e4390f2bb4b": "2026-12-22",
+  "3cebe2822ff8616f": "2026-12-22",
+  "8f19294f7b76eb91": "2026-12-22",
+  "27ebbd4ba962c2f4": "2026-12-22",
+  "ad4cd3abaae9412a": "2026-12-22",
+  "bd0258f40a452c7f": "2026-12-22",
+  "20e38a47b36a3a89": "2026-12-22",
+  "f0c849744fdd74d6": "2026-12-22",
+  "becb67cdb7d8890d": "2026-12-22",
+  "57a3116ab752326d": "2026-12-22",
+  "49f68165ca35deae": "2026-12-22",
+  "ea6e876857b853e6": "2026-12-22",
+  "6ef64a0c2a12b7c2": "2026-12-22",
+  "2a52a024baa7a10b": "2026-12-22",
+  "b90145ce3a5a8c37": "2026-12-22",
+  "0e75192045da0428": "2026-12-22",
+  "ba57cc7726e4132b": "2026-12-22",
+  "bf869a20d4f55665": "2026-12-22",
+  "4d3e5a80e6d6c89f": "2026-12-22",
+  "b7d245ba5b47daeb": "2026-12-22",
+  "eb781f5ec4ef8d8d": "2026-12-22",
+  "c9c1c3fd20f9a4ba": "2026-12-22",
+  "054ada87f9874f72": "2026-12-22",
+  "733bd80ae9da1a81": "2026-12-22",
+  "ca662711cb6b912a": "2026-12-22",
+  "60ca967ad1e57dbb": "2026-12-22",
+  "c6a236c0e17bfa56": "2026-12-22",
+  "148e28c68be5cd17": "2026-12-22",
+  "b23b2d18c839f3c2": "2026-12-22",
+  "5e3315d7fc622265": "2026-12-22",
+  "27c83409078af4b1": "2026-12-22",
+  "4241c719dd1bbe52": "2026-12-22",
+  "3a56185f54b36734": "2026-12-22",
+  "f64231323ebe550e": "2026-12-22",
+  "1068ea550372da88": "2026-12-22",
+  "b148c100ce5cb071": "2026-12-22",
+  "bd307c1d966ceb64": "2026-12-22",
+  "73aeb1fda4518e7c": "2026-12-22"
  },
  "price_alerted": {
   "2026-12-15": [
@@ -740,7 +804,10 @@
   "2026-12-21": [
    "GREAVESCOT:price"
   ],
-  "2026-12-22": []
+  "2026-12-22": [
+   "LAURUSLABS:price",
+   "JAYBEE:price"
+  ]
  },
  "events": {
   "2026-12-15": [
@@ -969,6 +1036,50 @@
     "importance": 6,
     "time": "18:05"
    }
+  ],
+  "2026-12-22": [
+   {
+    "symbol": "LAURUSLABS",
+    "event": "Jefferies upgraded Laurus Labs to 'Buy' from a lower rating and raised its target price by roughly 50-60%, after the stock had already rallied about 151% in 2026.",
+    "impact": "Bullish",
+    "importance": 6,
+    "time": "18:01"
+   },
+   {
+    "symbol": "SONACOMS",
+    "event": "Q2FY27 earnings: PAT up 29% YoY to \u20b9223 crore, beating analyst estimates",
+    "impact": "Bullish",
+    "importance": 8,
+    "time": "18:01"
+   },
+   {
+    "symbol": "EQUITASBNK",
+    "event": "Board finalising MD & CEO shortlist for Equitas SFB within 10 days, as part of succession planning",
+    "impact": "Neutral",
+    "importance": 6,
+    "time": "18:01"
+   },
+   {
+    "symbol": "JUBLINGREA",
+    "event": "Subsidiary amended agrochemical contract manufacturing agreement, entitling it to up to USD 58.5 million, disclosed via NSE filing on strategic/manufacturing tie-up arrangements",
+    "impact": "Bullish",
+    "importance": 7,
+    "time": "18:01"
+   },
+   {
+    "symbol": "LAURUSLABS",
+    "event": "Price +6.3% today at \u20b92,860.00 (volume 2.7x 20-day avg)",
+    "impact": "Bullish (price action)",
+    "importance": 6,
+    "time": "18:01"
+   },
+   {
+    "symbol": "JAYBEE",
+    "event": "Price -5.0% today at \u20b955.00 (volume 0.9x 20-day avg)",
+    "impact": "Bearish (price action)",
+    "importance": 6,
+    "time": "18:01"
+   }
   ]
  },
  "bse_codes": {},
@@ -1056,12 +1167,30 @@
   "a0b7ff22c5188d05": "2026-12-22",
   "647976aa6a6f8ce7": "2026-12-22",
   "5e0ada60ad9e701a": "2026-12-22",
-  "7fe0f0547ca5a3b1": "2026-12-22"
+  "7fe0f0547ca5a3b1": "2026-12-22",
+  "5c85d4fedcfff609": "2026-12-22",
+  "a07808bcfbadc25b": "2026-12-22",
+  "a80a40fa66571d0e": "2026-12-22",
+  "0416da5dbfeb1bb8": "2026-12-22",
+  "97f2340771924480": "2026-12-22",
+  "145636942750beba": "2026-12-22",
+  "11fa24a813b4e896": "2026-12-22",
+  "3af98f50a247c759": "2026-12-22",
+  "13d4a344b5e9b845": "2026-12-22",
+  "e6f9c18ce1da84b8": "2026-12-22",
+  "75d610765a13d903": "2026-12-22",
+  "ad4cd3abaae9412a": "2026-12-22",
+  "733bd80ae9da1a81": "2026-12-22",
+  "ca662711cb6b912a": "2026-12-22",
+  "148e28c68be5cd17": "2026-12-22",
+  "4241c719dd1bbe52": "2026-12-22",
+  "3a56185f54b36734": "2026-12-22",
+  "bd307c1d966ceb64": "2026-12-22"
  },
- "last_report": "2026-12-22T08:01",
+ "last_report": "2026-12-22T18:01",
  "filing_sources": {
-  "checked": "2026-12-22 08:00",
-  "NSE": "ok: 6 filings for 6 stocks",
+  "checked": "2026-12-22 18:00",
+  "NSE": "ok: 8 filings for 7 stocks",
   "BSE": "failed: BSE refused the request (HTTP 403)"
  },
  "known_symbols": [
@@ -1137,11 +1266,11 @@
   "KARBON": 90.8
  },
  "sent_slots": {
-  "2026-12-19-morning": "08:05",
   "2026-12-20-morning": "08:01",
   "2026-12-20-evening": "18:01",
   "2026-12-21-morning": "08:01",
   "2026-12-21-evening": "18:05",
-  "2026-12-22-morning": "08:01"
+  "2026-12-22-morning": "08:01",
+  "2026-12-22-evening": "18:02"
  }
 }
